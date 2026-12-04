@@ -1,0 +1,4 @@
+# Each learner's own progress file, created during a course
+PROGRESS.md
+node_modules/
+.DS_Store

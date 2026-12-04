@@ -1,0 +1,16 @@
+import { proxyActivities } from '@temporalio/workflow';
+import type * as activities from './activities';
+import type { DeliveryRequest } from './shared';
+
+const { getQuote } = proxyActivities<typeof activities>({
+  startToCloseTimeout: '5 seconds',
+});
+
+export async function greetCustomer(name: string): Promise<string> {
+  return `Hello, ${name}! Thanks for flying with Parcel Pigeon.`;
+}
+
+export async function bookDelivery(request: DeliveryRequest): Promise<string> {
+  const quote = await getQuote(request.zone);
+  return `${request.customer}, your parcel to ${quote.zone} costs ${quote.price} and arrives in about ${quote.eta}.`;
+}

@@ -1,0 +1,5 @@
+---
+description: Start lesson 5.1 of Learn Temporal with AI (Temporal 102)
+---
+
+Start lesson 5.1, as the "Starting a lesson" section of `AGENTS.md` describes.
