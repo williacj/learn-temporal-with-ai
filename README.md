@@ -21,12 +21,16 @@ Both use TypeScript and continue the same app, for a fictional courier called Pa
 
 ## Start
 
-You need Node.js 20.3 or newer, the [Temporal CLI](https://docs.temporal.io/cli#install), and an
-AI coding tool that runs in your terminal and reads `AGENTS.md` or `CLAUDE.md`.
+**New here? Follow [GETTING-STARTED.md](GETTING-STARTED.md)**: installing the tools, getting the
+course, a setup check, and troubleshooting, in about 15 minutes.
+
+The short version, if you have Node.js 20.3+, the [Temporal CLI](https://docs.temporal.io/cli#install),
+and an AI coding tool for the terminal:
 
 ```bash
-git clone <this repository>
+git clone https://github.com/williacj/learn-temporal-with-ai
 cd learn-temporal-with-ai/101     # or 102
+npm run check --prefix app        # checks your setup; changes nothing
 claude                            # or: codex, copilot, ...
 ```
 

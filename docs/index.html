@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learn Temporal with AI: unofficial hands-on courses</title>
+<meta name="description" content="Unofficial, hands-on Temporal 101 and 102 courses in TypeScript, taught one idea at a time by the AI coding tool in your terminal.">
+<style>
+  :root {
+    --bg: #fbfaf7;
+    --surface: #ffffff;
+    --text: #1c1f23;
+    --muted: #5b6470;
+    --line: #e3e0d8;
+    --accent: #0f6b5c;
+    --accent-soft: #e4f2ee;
+    --code-bg: #f3f1ec;
+    --note-bg: #fff6e0;
+    --note-line: #e9cf8f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14171a;
+      --surface: #1b1f23;
+      --text: #e7e9ec;
+      --muted: #a2abb5;
+      --line: #2d333a;
+      --accent: #5fc4ad;
+      --accent-soft: #1d3530;
+      --code-bg: #22272d;
+      --note-bg: #2b2616;
+      --note-line: #5c4d22;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main, header, footer { max-width: 46rem; margin: 0 auto; padding: 0 1.25rem; }
+  header { padding-top: 3.5rem; padding-bottom: 1rem; }
+  h1 { font-size: 2.3rem; line-height: 1.15; margin: 0 0 0.75rem; letter-spacing: -0.01em; }
+  h2 { font-size: 1.4rem; margin: 2.75rem 0 0.75rem; }
+  h3 { font-size: 1.1rem; margin: 1.5rem 0 0.5rem; }
+  p { margin: 0 0 1rem; }
+  a { color: var(--accent); }
+  .lede { font-size: 1.2rem; color: var(--muted); max-width: 38rem; }
+  .note {
+    background: var(--note-bg);
+    border: 1px solid var(--note-line);
+    border-radius: 10px;
+    padding: 0.85rem 1rem;
+    font-size: 0.95rem;
+    margin: 1.25rem 0 0;
+  }
+  .steps { counter-reset: step; list-style: none; padding: 0; margin: 0; }
+  .steps > li {
+    counter-increment: step;
+    position: relative;
+    padding: 0 0 1.25rem 2.75rem;
+  }
+  .steps > li::before {
+    content: counter(step);
+    position: absolute; left: 0; top: 0.05rem;
+    width: 1.9rem; height: 1.9rem; border-radius: 50%;
+    background: var(--accent-soft); color: var(--accent);
+    font-weight: 700; display: grid; place-items: center; font-size: 0.95rem;
+  }
+  .steps > li > strong:first-child { display: block; }
+  code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.88em; }
+  code { background: var(--code-bg); padding: 0.1em 0.35em; border-radius: 5px; }
+  pre {
+    background: var(--code-bg);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 0.9rem 1rem;
+    overflow-x: auto;
+    margin: 0.5rem 0 1rem;
+    line-height: 1.5;
+  }
+  pre code { background: none; padding: 0; }
+  .prompt { position: relative; }
+  .prompt pre { white-space: pre-wrap; padding-right: 5.5rem; }
+  .copy {
+    position: absolute; top: 0.6rem; right: 0.6rem;
+    font: inherit; font-size: 0.85rem;
+    background: var(--accent); color: var(--bg);
+    border: 0; border-radius: 7px; padding: 0.35rem 0.75rem; cursor: pointer;
+  }
+  .copy:focus-visible { outline: 3px solid var(--accent-soft); outline-offset: 2px; }
+  .cards { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 1.1rem 1.2rem;
+  }
+  .card h3 { margin-top: 0; }
+  .meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 0.6rem; }
+  details { margin-top: 0.5rem; }
+  summary { cursor: pointer; color: var(--accent); font-weight: 600; font-size: 0.95rem; }
+  ol.lessons { padding-left: 0; list-style: none; margin: 0.6rem 0 0; font-size: 0.93rem; }
+  ol.lessons li { padding: 0.2rem 0; border-bottom: 1px solid var(--line); }
+  ol.lessons li:last-child { border-bottom: 0; }
+  ol.lessons span { color: var(--muted); display: inline-block; min-width: 2.4rem; font-variant-numeric: tabular-nums; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.95rem; margin: 0.5rem 0 1rem; }
+  th, td { text-align: left; padding: 0.45rem 0.6rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; }
+  footer { color: var(--muted); font-size: 0.9rem; padding-top: 2rem; padding-bottom: 3rem; margin-top: 2rem; border-top: 1px solid var(--line); }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Learn Temporal with AI</h1>
+  <p class="lede">Hands-on Temporal courses taught by the AI coding tool in your terminal. You build
+  one small, real app step by step, and your tutor explains one idea at a time, has you predict what
+  will happen, then has you run it, break it, and fix it.</p>
+  <p class="note"><strong>Unofficial.</strong> A community project, not affiliated with, endorsed
+  by, or maintained by Temporal Technologies. The official place to learn Temporal is
+  <a href="https://learn.temporal.io">learn.temporal.io</a>. All lesson text and code here are original.</p>
+</header>
+
+<main>
+
+<h2 id="start">Start in about 15 minutes</h2>
+<ol class="steps">
+  <li><strong>Install the tools</strong>
+    Node.js 20.3 or newer, the <a href="https://docs.temporal.io/cli#install">Temporal CLI</a>
+    (<code>brew install temporal</code> on a Mac), Git, and an AI coding tool for the terminal:
+    <a href="https://claude.com/claude-code">Claude Code</a>,
+    <a href="https://github.com/openai/codex">Codex CLI</a>,
+    <a href="https://github.com/github/copilot-cli">GitHub Copilot CLI</a>, or a similar tool that
+    reads <code>AGENTS.md</code>.</li>
+  <li><strong>Get the course</strong>
+    The easy way: make an empty folder, open your AI tool in it, and paste this.
+    <div class="prompt">
+      <pre><code id="prompt-text">Clone https://github.com/williacj/learn-temporal-with-ai into this folder. Then run "npm run check --prefix app" in its 101 folder and help me install anything it marks FAIL. Don't start any servers. When the check passes, tell me how to open you in the 101 folder so I can start lesson 1.1.</code></pre>
+      <button class="copy" type="button" data-copy="prompt-text">Copy</button>
+    </div>
+    Or do it yourself:
+<pre><code>git clone https://github.com/williacj/learn-temporal-with-ai
+cd learn-temporal-with-ai/101
+npm run check --prefix app    # checks your setup; changes nothing</code></pre>
+  </li>
+  <li><strong>Start the first lesson</strong>
+    Open your AI tool <em>inside the course folder</em> (<code>101</code> or <code>102</code>) and say
+    <strong>start lesson 1.1</strong>. In Claude Code, <code>/start-1-1</code> works too. To come back
+    later, open it in the same folder and say "start lesson" with the next number.</li>
+</ol>
+
+<h2 id="courses">The courses</h2>
+<p>Both use TypeScript and build the same app, for a fictional same-day courier called Parcel Pigeon.
+New to Temporal? Start with 101. Took Temporal 101 elsewhere? You can start with 102; its first
+lesson has a short catch-up.</p>
+
+<div class="cards">
+  <section class="card">
+    <h3>Temporal 101</h3>
+    <p class="meta">About 3 hours · 10 lessons, plus an optional Temporal Cloud lesson</p>
+    <p>Workflows, Activities, Workers, Event History, retries, and replay.</p>
+    <details>
+      <summary>Lessons</summary>
+      <ol class="lessons">
+        <li><span>1.1</span>Welcome and setup</li>
+        <li><span>1.2</span>What Temporal is</li>
+        <li><span>2.1</span>Your first Workflow</li>
+        <li><span>2.2</span>Running a Workflow</li>
+        <li><span>2.3</span>Seeing what happened</li>
+        <li><span>2.4</span>Changing a Workflow</li>
+        <li><span>3.1</span>Activities</li>
+        <li><span>3.2</span>When things fail</li>
+        <li><span>3.3</span>The whole picture</li>
+        <li><span>3.4</span>Wrap-up</li>
+        <li><span>4.1</span>Running on Temporal Cloud (optional)</li>
+      </ol>
+    </details>
+  </section>
+  <section class="card">
+    <h3>Temporal 102</h3>
+    <p class="meta">About 5 hours · 13 lessons</p>
+    <p>Inputs and IDs, durable timers, determinism, a bad deploy and how to recover, testing,
+    debugging, and production builds.</p>
+    <details>
+      <summary>Lessons</summary>
+      <ol class="lessons">
+        <li><span>1.1</span>Welcome and setup</li>
+        <li><span>1.2</span>Key concepts, revisited</li>
+        <li><span>2.1</span>Inputs, results, and IDs</li>
+        <li><span>2.2</span>Logs and results</li>
+        <li><span>2.3</span>Durable timers</li>
+        <li><span>3.1</span>Event History in depth</li>
+        <li><span>3.2</span>Determinism</li>
+        <li><span>3.3</span>A bad deploy</li>
+        <li><span>4.1</span>Testing Activities</li>
+        <li><span>4.2</span>Testing Workflows</li>
+        <li><span>4.3</span>Debugging</li>
+        <li><span>5.1</span>Toward production</li>
+        <li><span>5.2</span>Wrap-up</li>
+      </ol>
+    </details>
+  </section>
+</div>
+
+<h2 id="how">How a lesson works</h2>
+<p>Each lesson is a script your AI tool follows: what to explain, where to stop and wait for you,
+what to have you predict, and how to check your work. Choose <strong>You drive</strong> (you type
+the code and run the commands) or <strong>I drive</strong> (the tutor edits, you predict and
+review) at the start, and switch any time. Your progress is saved in a <code>PROGRESS.md</code> file
+in the course folder.</p>
+
+<h2 id="help">If something goes wrong</h2>
+<table>
+  <tr><th>You see</th><th>Try</th></tr>
+  <tr><td><code>command not found</code> after installing</td><td>Open a new terminal window.</td></tr>
+  <tr><td>The check says Node.js is too old</td><td>Install the current LTS from <a href="https://nodejs.org">nodejs.org</a>.</td></tr>
+  <tr><td>Port 7233 already in use</td><td>A Temporal dev server is probably already running. Use it, or stop it with Ctrl+C in its terminal.</td></tr>
+  <tr><td>The tutor doesn't seem to know the course</td><td>Open your AI tool inside <code>101</code> or <code>102</code>, not the top folder.</td></tr>
+</table>
+<p>More in the <a href="https://github.com/williacj/learn-temporal-with-ai/blob/main/GETTING-STARTED.md">full getting-started guide</a>.</p>
+
+<p>Built and tested on macOS. Linux should work the same way; Windows hasn't been tested.</p>
+
+</main>
+
+<footer>
+  <p><a href="https://github.com/williacj/learn-temporal-with-ai">Source on GitHub</a> · MIT License</p>
+  <p>This project is not affiliated with or endorsed by Temporal Technologies.</p>
+</footer>
+
+<script>
+  document.querySelectorAll('button[data-copy]').forEach(function (button) {
+    button.addEventListener('click', function () {
+      var text = document.getElementById(button.dataset.copy).textContent;
+      var done = function () {
+        button.textContent = 'Copied';
+        setTimeout(function () { button.textContent = 'Copy'; }, 1800);
+      };
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(done);
+      } else {
+        var area = document.createElement('textarea');
+        area.value = text;
+        document.body.appendChild(area);
+        area.select();
+        document.execCommand('copy');
+        area.remove();
+        done();
+      }
+    });
+  });
+</script>
+</body>
+</html>

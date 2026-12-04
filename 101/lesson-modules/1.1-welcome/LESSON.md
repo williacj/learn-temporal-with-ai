@@ -65,18 +65,25 @@ Why Temporal: <their answer, short>
 
 ## Step 3: Check the tools
 
-Run these yourself (read-only) and report what you find:
+Run the course's setup check yourself (read-only: it starts and changes nothing) and report what
+it found, in a sentence or two:
 
 ```bash
-node --version
-temporal --version
+npm run check --prefix app
 ```
+
+It checks Node, the Temporal CLI, whether the app's packages are installed, whether a Temporal
+Service is already running, and whether the courier service's port is free. `INFO` lines are
+expected at this point. (`--prefix app` runs it in `app/` without changing folders.) If it can't
+run at all (no Node), fall back to `node --version` and `temporal --version`.
 
 - Node must be 20.3 or newer (the pinned Temporal SDK requires it).
 - If `temporal` is missing: on macOS, `brew install temporal`. On other systems, point them to
   https://docs.temporal.io/cli#install. Wait while they install it.
+- A `WARN` about the courier port: help them free it or choose another port, as the message says.
 
-STOP if anything is missing; otherwise continue straight to Step 4.
+STOP if anything shows `FAIL`; once they've fixed it, run the check again. Otherwise continue
+straight to Step 4.
 
 ## Step 4: Start the Temporal Service
 

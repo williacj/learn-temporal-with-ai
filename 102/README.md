@@ -35,11 +35,13 @@ a running booking, and finish with a production-style build.
 
 ## Start
 
-From the repository root:
+First time? See [GETTING-STARTED.md](../GETTING-STARTED.md) for installing the tools. Then, from
+the repository root:
 
 ```bash
 cd 102
-claude        # or: codex, copilot, ...
+npm run check --prefix app   # checks your setup; changes nothing
+claude                       # or: codex, copilot, ...
 ```
 
 Then say **start lesson 1.1**. To resume later, open your AI tool in this folder and say "start

@@ -33,11 +33,13 @@ Workflow its Worker abandoned.
 
 ## Start
 
-From the repository root:
+First time? See [GETTING-STARTED.md](../GETTING-STARTED.md) for installing the tools. Then, from
+the repository root:
 
 ```bash
 cd 101
-claude        # or: codex, copilot, ...
+npm run check --prefix app   # checks your setup; changes nothing
+claude                       # or: codex, copilot, ...
 ```
 
 Then say **start lesson 1.1**. Your tutor takes it from there. To resume later, open your AI tool
