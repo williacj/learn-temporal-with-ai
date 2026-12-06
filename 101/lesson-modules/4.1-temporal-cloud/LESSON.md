@@ -104,7 +104,7 @@ and on Cloud with three variables set. The secret never enters the code.
 
 DO (learner; in **I drive** mode, you make the edits after saying what it's changing):
 
-In `app/src/config.ts`, add:
+In `app/src/config.ts`, add at the end of the file:
 
 ```typescript
 export const TEMPORAL_NAMESPACE = process.env.TEMPORAL_NAMESPACE ?? 'default';
@@ -112,7 +112,12 @@ export const TEMPORAL_NAMESPACE = process.env.TEMPORAL_NAMESPACE ?? 'default';
 export const TEMPORAL_API_KEY = process.env.TEMPORAL_API_KEY;
 ```
 
-In `app/src/worker.ts`, import both, then change the connection and the Namespace:
+In `app/src/worker.ts`, import both, then change the connection and the Namespace. Three
+replacements; `// ...` stands for lines that stay as they are:
+- `import { TEMPORAL_ADDRESS } from './config';` becomes the three-name import;
+- `const connection = await NativeConnection.connect({ address: TEMPORAL_ADDRESS });` becomes the
+  multi-line `connect` call;
+- `namespace: 'default',` becomes `namespace: TEMPORAL_NAMESPACE,`.
 
 ```typescript
 import { TEMPORAL_ADDRESS, TEMPORAL_API_KEY, TEMPORAL_NAMESPACE } from './config';
@@ -128,6 +133,7 @@ import { TEMPORAL_ADDRESS, TEMPORAL_API_KEY, TEMPORAL_NAMESPACE } from './config
 ```
 
 Also have them add the Namespace to the Worker's startup line, so they can see where it connected:
+replace the ``console.log(`Worker polling task queue ...`);`` line with:
 
 ```typescript
     console.log(
@@ -135,7 +141,12 @@ Also have them add the Namespace to the Worker's startup line, so they can see w
     );
 ```
 
-In `app/src/client.ts`, make the same changes:
+In `app/src/client.ts`, make the same changes. Three replacements; `// ...` stands for lines that
+stay as they are:
+- `import { TEMPORAL_ADDRESS } from './config';` becomes the three-name import;
+- `const connection = await Connection.connect({ address: TEMPORAL_ADDRESS });` becomes the
+  multi-line `connect` call;
+- `const client = new Client({ connection });` becomes the line with `namespace`.
 
 ```typescript
 import { TEMPORAL_ADDRESS, TEMPORAL_API_KEY, TEMPORAL_NAMESPACE } from './config';

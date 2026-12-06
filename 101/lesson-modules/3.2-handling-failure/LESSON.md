@@ -100,7 +100,8 @@ you set the maximum to?"
 
 STOP
 
-DO (learner): add a `retry` block to the `proxyActivities` options in `workflows.ts`:
+DO (learner): add a `retry` block to the `proxyActivities` options in `workflows.ts`, after the
+`startToCloseTimeout` line. The whole call should then read:
 
 ```typescript
 const { getQuote } = proxyActivities<typeof activities>({
@@ -152,7 +153,7 @@ SAY: The fix is to tell Temporal this failure is final. Temporal decides this by
 *type*, not by your intent: an `ApplicationFailure` created with `nonRetryable` stops the retries.
 (The same type matters in Workflow code: throwing an `ApplicationFailure` there fails the Workflow,
 while a plain `Error` only fails the Workflow Task, as in lesson 3.1.) Update `getQuote` in
-`activities.ts`:
+`activities.ts`: this is the whole file, so replace everything in it with:
 
 ```typescript
 import { ApplicationFailure } from '@temporalio/activity';

@@ -212,7 +212,9 @@ STOP
 
 SAY: The Worker must also know about the Activity, so it can run it when the Service asks.
 
-DO (learner): in `app/src/worker.ts`, add the import and the `activities` option:
+DO (learner): in `app/src/worker.ts`, add the import below the other imports, and the
+`activities` option on a new line after `workflowsPath: require.resolve('./workflows'),` (here
+`// ...` stands for lines that stay as they are):
 
 ```typescript
 import * as activities from './activities';
@@ -222,7 +224,11 @@ import * as activities from './activities';
 ```
 
 And in `app/src/client.ts`, switch to the new Workflow. Show the changed lines, or offer to copy
-`client.ts` from `checkpoints/after-3-1/`:
+`client.ts` from `checkpoints/after-3-1/`. Three replacements; `// ...` stands for lines that stay
+as they are (the connection and `const client` lines, and the two `console.log` lines):
+- `import { greetCustomer } from './workflows';` becomes the `bookDelivery` import;
+- `const [name = 'Ada'] = process.argv.slice(2);` becomes the `customer`/`zone` line;
+- the whole `client.workflow.start(greetCustomer, { ... });` call becomes the new one.
 
 ```typescript
 import { bookDelivery } from './workflows';
