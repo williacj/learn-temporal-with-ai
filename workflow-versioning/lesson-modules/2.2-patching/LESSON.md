@@ -93,7 +93,9 @@ records that in the history. On replay, it returns `true` only if the history ha
 old booking's history has none, so it replays down the old path.
 
 DO: in `workflows.ts`, import `patched` from `@temporalio/workflow` and make the change
-conditional:
+conditional: in `bookDelivery`, replace the two lines you added in Step 1, from
+`const courier = await assignCourier(...` through the `const confirmation = ...` line that ends
+`` Courier: ${courier}.`; ``, with these lines (everything above and below them stays):
 
 ```typescript
   let confirmation = `${request.customer}, your parcel to ${quote.zone} costs ${quote.price} and arrives in about ${quote.eta}.`;

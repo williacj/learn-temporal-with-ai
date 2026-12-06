@@ -167,7 +167,10 @@ showed one). Say what's wrong, not what the customer wrote.
 
 STOP
 
-DO: in `workflows.ts`, replace the comment and message in the `throw`:
+DO: in `workflows.ts`, inside the `if` that checks the instructions' length, replace the comment
+`// Include the text so support can see what was rejected.` and the whole statement below it, from
+`throw ApplicationFailure.nonRetryable(` through its closing `);`, with these lines (the `if` and
+its closing `}` stay):
 
 ```typescript
     // Say what's wrong without repeating the customer's text: errors are stored and shown too (lesson 3.3).

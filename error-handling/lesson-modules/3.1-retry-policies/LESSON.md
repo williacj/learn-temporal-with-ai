@@ -203,11 +203,16 @@ ASK: "Which existing test do you expect to fail now, and why?"
 STOP
 
 (The `chargeCard` Activity test asserts `nonRetryable === true`.) DO: in
-`app/src/activities.test.ts`, rename it and change the assertion:
+`app/src/activities.test.ts`, in `describe('chargeCard', ...)`, two changes. Replace the test's
+first line, `it('fails without retrying when the card is declined', async () => {`, with:
 
 ```typescript
   it('reports a declined card as type CardDeclined', async () => {
 ```
+
+and, a few lines further down in the same test, replace `assert.strictEqual(err.nonRetryable, true);`
+with the two lines below. (The `getQuote` test near the top of the file has the same assertion;
+leave that one alone.) The rest of the test stays.
 
 ```typescript
       // Whether to retry is now the caller's decision (nonRetryableErrorTypes), not the Activity's.
@@ -215,7 +220,10 @@ STOP
 ```
 
 And in `app/src/workflows.test.ts`, the declined test's `chargeCard` mock no longer marks the
-failure non-retryable, so the Workflow's own Retry Policy is what stops it:
+failure non-retryable, so the Workflow's own Retry Policy is what stops it. In that test's `mocks`,
+replace the whole `chargeCard` entry, all three lines: `chargeCard: sinon.stub().rejects(`, the
+`ApplicationFailure.create({ ... nonRetryable: true }),` line, and the `),` line on its own that
+closes it. Put these lines in its place (the other mocks stay):
 
 ```typescript
       chargeCard: sinon.stub().rejects(

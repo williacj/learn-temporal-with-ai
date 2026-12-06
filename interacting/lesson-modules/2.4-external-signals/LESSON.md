@@ -186,7 +186,9 @@ SAY: Settle it with their answer. This course's choice: finish the booking, log 
 record `billing: 'not recorded'` in the result (the parcel was delivered; billing is finance's
 problem). And open tabs ahead of time with `npm run charge`, which uses Signal-With-Start.
 
-DO: in `workflows.ts`, wrap the signal:
+DO: in `workflows.ts`, wrap the signal: inside `if (request.account)`, replace the three lines from
+`await tab.signal(addChargeSignal, ...` through the `log.info('Charge sent to the account tab', ...);`
+line with the lines below (the `const tab = ...` line above them and the `if` stay):
 
 ```typescript
     try {

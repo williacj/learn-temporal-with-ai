@@ -93,7 +93,9 @@ Temporal treats as a bug and retries, keeping the Workflow open for a fix.) If t
 offer the run below as optional and go to Step 5 if they decline. Otherwise, everyone does Steps
 3 and 4 (REQUIRED).
 
-DO: change the throw to a plain error, for this experiment only:
+DO: in `app/src/workflows.ts`, inside the `if (!request.card)` block, replace the line
+`throw ApplicationFailure.create({ type: 'MissingCard', ... });` with a plain error, for this
+experiment only (the `if`, its comment and its closing `}` stay):
 
 ```typescript
     throw new Error(`${request.customer} has no card on file`);
@@ -174,7 +176,9 @@ SAY: Completed, with no money taken: a swallowed error. In this code TypeScript 
 is that lucky. A `catch` must either handle the failure fully or rethrow.
 
 DO: in `app/src/workflows.ts`, add `ActivityFailure` to the import from `@temporalio/workflow`, add
-`Charge` to the type import from `./shared`, and replace the `chargeCard` call with:
+`Charge` to the type import from `./shared`, and replace the whole `chargeCard` call, from
+`const charge = await chargeCard({` through its closing `});`, with the lines below. The
+`Payment taken` log line after it stays.
 
 ```typescript
   let charge: Charge;

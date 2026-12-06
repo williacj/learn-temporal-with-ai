@@ -88,7 +88,9 @@ SAY: `CancellationScope.nonCancellable(fn)` runs `fn` in a scope that ignores th
 cancellation. Cleanup belongs there.
 
 DO: in `app/src/workflows.ts`, add `CancellationScope` to the import from
-`@temporalio/workflow`, and in the outer `catch`, wrap the loop:
+`@temporalio/workflow`, and in the outer `catch`, wrap the loop: replace everything inside that
+`catch`, from the `log.warn('Booking did not complete; undoing its steps', ...)` line through
+`throw err;`, with the lines below (the `catch (err) {` line and its closing `}` stay):
 
 ```typescript
     log.warn('Booking did not complete; undoing its steps', { steps: compensations.length });

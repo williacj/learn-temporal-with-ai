@@ -132,7 +132,9 @@ was ever scheduled, and the error ended the Workflow as Canceled.
 SAY: The fix is a nested scope: `CancellationScope.nonCancellable(fn)` runs `fn` in a child scope
 that ignores its parent's cancellation.
 
-DO: in `workflows.ts`, import `CancellationScope`, and replace the notice line:
+DO: in `workflows.ts`, import `CancellationScope`, and in the `catch`, replace the line
+`await sendCancellationNotice({ workflowId: workflowInfo().workflowId, customer: request.customer });`
+with these lines (the `setStage` and `log.info` lines above it stay):
 
 ```typescript
       // The booking's scope is canceled, so run the notice in a scope that can't be canceled.

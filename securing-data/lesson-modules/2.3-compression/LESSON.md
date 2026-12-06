@@ -61,8 +61,11 @@ DO: two more edits. In `workflows.ts`, in the `writeReceipt({ ... })` call, afte
     manifestLines: request.manifest ? request.manifest.trimEnd().split('\n').length : undefined,
 ```
 
-In `client.ts`: add `import { readFileSync } from 'node:fs';` after the first import; change the
-usage comment and the line below it so a fifth argument is a manifest file:
+In `client.ts`: add `import { readFileSync } from 'node:fs';` after the first import. Then, so a
+fifth argument is a manifest file, replace the usage comment
+`// npm run client -- <customer> <zone> [order number] [instructions]` and the whole statement
+below it, both of its lines, from `const [customer = 'Ada', ...` through `process.argv.slice(2);`,
+with these four lines (the pickup lines below them stay):
 
 ```typescript
   // npm run client -- <customer> <zone> [order number] [instructions] [manifest file]

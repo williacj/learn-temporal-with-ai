@@ -68,7 +68,8 @@ In `chargeCard`, replace the `Charging card` log line with:
   log.info('Charging card', { card: request.card, amountCents, idempotencyKey });
 ```
 
-and send it with the request:
+and send it with the request: in the `fetch` options, replace the line
+`headers: { 'content-type': 'application/json' },` with:
 
 ```typescript
     headers: { 'content-type': 'application/json', 'Idempotency-Key': idempotencyKey },
@@ -143,12 +144,16 @@ This step is three edits (the imports, `newEnv`, the new test). Give the first t
 when the learner has made them, give the test and the SAY below in the next turn. Count the edits
 correctly when you announce them.
 
-DO: in `app/src/activities.test.ts`, make `newEnv` accept Activity info:
+DO: in `app/src/activities.test.ts`, make `newEnv` accept Activity info. Replace the import line
+`import { ApplicationFailure } from '@temporalio/activity';` with the first line below, and add
+the second line after `import assert from 'node:assert';` (the other imports stay):
 
 ```typescript
 import { ApplicationFailure, type Info } from '@temporalio/activity';
 import { randomUUID } from 'node:crypto';
 ```
+
+and replace the line that starts `const newEnv = () =>` with:
 
 ```typescript
 const newEnv = (info?: Partial<Info>) => new MockActivityEnvironment(info, { logger: new DefaultLogger('ERROR') });

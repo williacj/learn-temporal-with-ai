@@ -178,7 +178,9 @@ and the next attempt can read the last recorded ones as `activityInfo().heartbea
 resume instead of starting over.
 
 DO: in `app/src/activities.ts`, add `heartbeat` to the import from `@temporalio/activity`. In
-`dispatchCourier`, replace the loop's first line with a start point read from the last heartbeat:
+`dispatchCourier`, replace the loop's first line,
+`for (let courier = 1; courier <= COURIERS; courier++) {`, with a start point read from the last
+heartbeat (the loop's body stays):
 
 ```typescript
   // On a retry, carry on from the last progress this Activity reported, instead of from courier 1.

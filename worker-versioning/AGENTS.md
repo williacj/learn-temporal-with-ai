@@ -167,10 +167,12 @@ At the start of lesson 1.1 the learner picks a mode, which you record in `PROGRE
 
 The learner can switch at any time by saying so. Update `PROGRESS.md` when they do.
 
-When you point the learner at code to replace, name it by its text (quote the first and last
-lines) or by the function it's in, not by line numbers: an earlier edit changes the line numbers
-of everything below it. Say what stays, too. If you do give line numbers for several edits in one
-file, list the edits bottom-up, so earlier edits don't shift later ones.
+When you point the learner at code to replace, name it by its text (quote the first and last lines)
+or by the function it's in, not by line numbers: an earlier edit changes the line numbers of
+everything below it. Say what stays, too. If you do give line numbers for several edits in one file,
+list the edits bottom-up, so earlier edits don't shift later ones. Put these pointers in the prose
+around the code block, not as `//` comments inside it, so pasting the block doesn't add them to the
+file.
 
 ## Running processes
 
