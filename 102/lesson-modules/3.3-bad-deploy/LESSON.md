@@ -169,13 +169,24 @@ what happens to 3302 and to 3304 after the rollback."
 
 STOP
 
-DO (learner): start a booking, then within 30 seconds put `bookDelivery` back the way it was
-(`writeReceipt` before the `sleep`, as in `checkpoints/after-2-3/workflows.ts`), run
-`npm run typecheck`, and restart the Worker:
+DO (learner): three parts, in this order. Editing the file first takes the hurry out of it: the
+running Worker keeps the code it loaded at startup, so the change waits for the restart.
+
+1. Put `bookDelivery` back the way it was (`writeReceipt` before the `sleep`, as in
+   `checkpoints/after-2-3/workflows.ts`) and run `npm run typecheck`. Don't restart the Worker yet.
+2. Start a booking. It runs on the new code, which the Worker still has loaded:
 
 ```bash
 temporal workflow start --type bookDelivery --task-queue parcel-pigeon --workflow-id delivery-order-3304 --input '{"customer":"Ed","zone":"harbor"}'
 ```
+
+3. Wait until the Worker logs `Waiting before the follow-up` for 3304 (the new code's line, a
+   second or two after the start), then restart the Worker (Ctrl+C, `npm run worker`) within 30
+   seconds of the start.
+
+If the restart comes before that log line, the old code makes every decision and 3304 simply
+completes; if it comes after the 30 seconds, 3304 finishes on the new code. Either way there's no
+error to see: repeat with ID 3314 (and use 3314 in the reset below).
 
 DO (learner): check `temporal workflow list` now and then for up to about two minutes. A stuck
 Workflow Task is retried with growing gaps counted from its first failure, so 3302 may finish as
