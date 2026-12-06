@@ -164,7 +164,9 @@ ASK: "Find the bug in `applyPromo`. Why does harbor work and midtown fail?"
 STOP
 
 SAY: 15% of 800 cents is exactly 120, but 15% of 1150 is 172.5, so the discounted price is 977.5
-cents. `formatCents` rightly refuses half a cent. The fix is to round the discount:
+cents. `formatCents` rightly refuses half a cent. The fix is to round the discount, in
+`applyPromo` in `activities.ts`: replace the line
+`const discounted = cents - (cents * percent) / 100;` with:
 
 ```typescript
   const discounted = Math.round(cents - (cents * percent) / 100);

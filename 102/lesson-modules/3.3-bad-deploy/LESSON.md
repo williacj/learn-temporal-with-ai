@@ -36,7 +36,9 @@ STOP
 
 ## Step 2: Make the change, but don't deploy yet
 
-DO: in `workflows.ts`, reorder the end of `bookDelivery` so it reads:
+DO: in `workflows.ts`, reorder the end of `bookDelivery`: replace everything from the
+`const confirmation = ...` line through `return { confirmation, receiptPath };` with the block
+below. The lines above it (`Booking started`, `getQuote`, `Quote received`) stay.
 
 ```typescript
   const confirmation = `${request.customer}, your parcel to ${quote.zone} costs ${quote.price} and arrives in about ${quote.eta}.`;

@@ -38,7 +38,7 @@ Temporal Service, not by the Worker's memory. No Worker needs to be running whil
 
 DO: three edits.
 
-1. `shared.ts`: add
+1. `shared.ts`: add at the end of the file:
 
 ```typescript
 export interface FollowUpRequest {
@@ -47,7 +47,8 @@ export interface FollowUpRequest {
 }
 ```
 
-2. `activities.ts`: a new Activity (and add `FollowUpRequest` to the type import):
+2. `activities.ts`: a new Activity at the end of the file (and add `FollowUpRequest` to the type
+   import):
 
 ```typescript
 // Stands in for sending an email. Writing a file named after the Workflow ID keeps it safe to repeat.
@@ -61,12 +62,15 @@ export async function sendFollowUp(request: FollowUpRequest): Promise<string> {
 ```
 
 3. `workflows.ts`: import `sleep` from `@temporalio/workflow`, add `sendFollowUp` to the
-`proxyActivities` list, add a constant below it, and replace the last log line of `bookDelivery`:
+`proxyActivities` list, and add this constant below the `proxyActivities(...)` call:
 
 ```typescript
 // How long after a booking to ask the customer how it went.
 const FOLLOW_UP_DELAY = '30 seconds';
 ```
+
+Then, at the end of `bookDelivery`, replace the last two lines,
+`log.info('Booking complete', { receiptPath });` and `return { confirmation, receiptPath };`, with:
 
 ```typescript
   log.info('Receipt written; waiting before the follow-up', { receiptPath, delay: FOLLOW_UP_DELAY });

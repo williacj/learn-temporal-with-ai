@@ -37,7 +37,9 @@ when it's replaying and stays quiet. They'll watch that happen in lesson 2.3.
 ## Step 2: Add log lines
 
 DO: in `workflows.ts`, import `log` from `@temporalio/workflow` and add three lines to
-`bookDelivery`:
+`bookDelivery`: `Booking started` as its first line, `Quote received` right after the `getQuote`
+line, and `Booking complete` just before the `return`. Here `...` stands for the lines in between,
+which stay as they are; nothing is replaced:
 
 ```typescript
   log.info('Booking started', { customer: request.customer, zone: request.zone });

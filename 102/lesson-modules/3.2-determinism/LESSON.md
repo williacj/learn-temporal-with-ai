@@ -59,7 +59,7 @@ STOP
 
 ## Step 3: Experiment 1, Node APIs in a Workflow
 
-DO: change `greetCustomer` in `workflows.ts` to:
+DO: in `workflows.ts`, replace the whole `greetCustomer` function with:
 
 ```typescript
 export async function greetCustomer(name: string): Promise<string> {

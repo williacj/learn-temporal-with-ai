@@ -44,7 +44,9 @@ just reads as `undefined`. The same advice applies to Activities and to results.
 
 DO: walk through these edits one file at a time, checking each:
 
-1. `shared.ts`: add an optional field to `DeliveryRequest`, and three new types:
+1. `shared.ts`: add an optional field to `DeliveryRequest`, and three new types. Replace the
+   `DeliveryRequest` interface with this block (its first interface is the new `DeliveryRequest`;
+   the other three go below it). `TASK_QUEUE` and `Quote` stay as they are:
 
 ```typescript
 export interface DeliveryRequest {
@@ -71,14 +73,17 @@ export interface BookingResult {
 }
 ```
 
-2. `activities.ts`: `getQuote` takes a `QuoteRequest`:
+2. `activities.ts`: `getQuote` takes a `QuoteRequest`. These two lines replace its first two
+   lines (the `export async function getQuote(zone: string)` line and the `const response` line);
+   the rest of `getQuote` stays:
 
 ```typescript
 export async function getQuote(request: QuoteRequest): Promise<Quote> {
   const response = await fetch(`${COURIER_URL}/quote?zone=${encodeURIComponent(request.zone)}`);
 ```
 
-and `writeReceipt` takes a `ReceiptRequest` and adds an `Instructions:` line when there are some:
+and `writeReceipt` takes a `ReceiptRequest` and adds an `Instructions:` line when there are some.
+Replace the whole `writeReceipt` function with:
 
 ```typescript
 export async function writeReceipt(request: ReceiptRequest): Promise<string> {
@@ -97,7 +102,8 @@ export async function writeReceipt(request: ReceiptRequest): Promise<string> {
 
 Update the type import at the top to `import type { Quote, QuoteRequest, ReceiptRequest } from './shared';`.
 
-3. `workflows.ts`: pass objects, and return both the confirmation and the receipt path:
+3. `workflows.ts`: pass objects, and return both the confirmation and the receipt path. Replace
+   the whole `bookDelivery` function with:
 
 ```typescript
 export async function bookDelivery(request: DeliveryRequest): Promise<BookingResult> {
@@ -141,13 +147,19 @@ Policy** controls that: `REJECT_DUPLICATE` refuses any reuse, so an order can be
 once.
 
 DO: update `client.ts`: read an order number and instructions from the arguments, use the new ID
-and policy, and print both result fields:
+and policy, and print both result fields. Two edits inside `run()`:
+
+1. Replace the line `const [customer = 'Ada', zone = 'harbor'] = process.argv.slice(2);` with:
 
 ```typescript
   // npm run client -- <customer> <zone> [order number] [instructions]
   const [customer = 'Ada', zone = 'harbor', orderNumber = String(Date.now()), instructions] =
     process.argv.slice(2);
 ```
+
+2. Replace everything from `const handle = await client.workflow.start(` through
+   ``console.log(`Result: ${await handle.result()}`);`` with the block below. The lines between the
+   two edits (`Connection.connect(...)` and `const client = new Client(...)`) stay as they are.
 
 ```typescript
   const handle = await client.workflow.start(bookDelivery, {
@@ -163,7 +175,8 @@ and policy, and print both result fields:
   console.log(`Receipt: ${result.receiptPath}`);
 ```
 
-Then `npm run typecheck` should be clean, and the learner restarts the Worker.
+The whole finished `run()` function is in `checkpoints/after-2-1/client.ts`, if the learner wants
+to compare. Then `npm run typecheck` should be clean, and the learner restarts the Worker.
 
 STOP
 

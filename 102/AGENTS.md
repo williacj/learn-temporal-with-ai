@@ -104,13 +104,18 @@ new term the first time you use it.
 At the start of lesson 1.1 the learner picks a mode, which you record in `PROGRESS.md`:
 
 - **You drive (default):** the learner edits the files and runs the commands. You explain, point
-  to the exact file and line, and review their work by reading the file. Offer a hint before
-  showing the answer. If they say "show me," show the code and let them type it.
+  to the exact file and the code to change, and review their work by reading the file. Offer a
+  hint before showing the answer. If they say "show me," show the code and let them type it.
 - **I drive:** you make the edits and run the one-off commands. Before every edit, say what you
   are about to change and why, and ask the learner to predict the effect. Keep the predict-then-run
   habit; watching only works if they are thinking ahead.
 
 The learner can switch at any time by saying so. Update `PROGRESS.md` when they do.
+
+When you point the learner at code to replace, name it by its text (quote the first and last
+lines) or by the function it's in, not by line numbers: an earlier edit changes the line numbers
+of everything below it. Say what stays, too. If you do give line numbers for several edits in one
+file, list the edits bottom-up, so earlier edits don't shift later ones.
 
 ## Running processes
 

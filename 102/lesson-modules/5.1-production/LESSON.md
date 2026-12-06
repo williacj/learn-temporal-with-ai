@@ -73,7 +73,8 @@ run().catch((err) => {
 });
 ```
 
-And in `worker.ts`, replace the `workflowsPath` line in `Worker.create` with:
+And in `worker.ts`, replace the line `workflowsPath: require.resolve('./workflows'),` in
+`Worker.create` with:
 
 ```typescript
       // In production, load the prebuilt bundle (npm run build); in development, bundle on startup.
@@ -140,7 +141,8 @@ const connection = await Connection.connect({
 - **Identity.** How this client is named in Event Histories. The default, `<process ID>@<hostname>`,
   says little when there are many machines.
 
-DO: in `client.ts`, give the client an identity:
+DO: in `client.ts`, give the client an identity: replace the line
+`const client = new Client({ connection, namespace: TEMPORAL_NAMESPACE });` with:
 
 ```typescript
   // identity: how this client appears in Event Histories (lesson 5.1). The default is <process ID>@<hostname>.

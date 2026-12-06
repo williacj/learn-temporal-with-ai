@@ -29,7 +29,8 @@ says they took 101 here: they did this in 101's lesson 3.2.) Today's question: w
 *Workflow code itself* throws?
 
 DO: add two deliberate failures to `greetCustomer` in `app/src/workflows.ts`. Add
-`ApplicationFailure` to the existing import from `@temporalio/workflow`, then:
+`ApplicationFailure` to the existing import from `@temporalio/workflow`, then replace the whole
+`greetCustomer` function with:
 
 ```typescript
 export async function greetCustomer(name: string): Promise<string> {
