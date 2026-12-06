@@ -1,0 +1,64 @@
+import { ActivityFailure, ApplicationFailure, log, proxyActivities, sleep, workflowInfo } from '@temporalio/workflow';
+import type * as activities from './activities';
+import type { BookingResult, Charge, DeliveryRequest } from './shared';
+
+const { getQuote, applyPromo, chargeCard, writeReceipt, sendFollowUp } = proxyActivities<typeof activities>({
+  startToCloseTimeout: '5 seconds',
+  retry: {
+    initialInterval: '1 second',
+    backoffCoefficient: 2,
+    maximumInterval: '10 seconds',
+  },
+});
+
+// How long after a booking to ask the customer how it went.
+const FOLLOW_UP_DELAY = '30 seconds';
+
+export async function greetCustomer(name: string): Promise<string> {
+  return `Hello, ${name}! Thanks for flying with Parcel Pigeon.`;
+}
+
+export async function bookDelivery(request: DeliveryRequest): Promise<BookingResult> {
+  log.info('Booking started', { customer: request.customer, zone: request.zone });
+  if (!request.card) {
+    // Fail the booking before anything is charged or booked.
+    throw ApplicationFailure.create({ type: 'MissingCard', message: `${request.customer} has no card on file` });
+  }
+  let quote = await getQuote({ zone: request.zone });
+  log.info('Quote received', { price: quote.price });
+  if (request.promoCode) {
+    quote = await applyPromo({ quote, promoCode: request.promoCode });
+  }
+  let charge: Charge;
+  try {
+    charge = await chargeCard({
+      reference: workflowInfo().workflowId,
+      customer: request.customer,
+      card: request.card,
+      price: quote.price,
+    });
+  } catch (err) {
+    // A declined card is the customer's problem to fix, so say so plainly. Keep the original as the cause.
+    if (err instanceof ActivityFailure && err.cause instanceof ApplicationFailure && err.cause.type === 'CardDeclined') {
+      throw ApplicationFailure.create({
+        type: 'PaymentDeclined',
+        message: `${request.customer}'s card was declined`,
+        cause: err,
+      });
+    }
+    throw err; // anything else: let it fail the booking as it is
+  }
+  log.info('Payment taken', { chargeId: charge.id });
+  const confirmation = `${request.customer}, your parcel to ${quote.zone} costs ${quote.price} and arrives in about ${quote.eta}.`;
+  const receiptPath = await writeReceipt({
+    workflowId: workflowInfo().workflowId,
+    customer: request.customer,
+    confirmation,
+    instructions: request.instructions,
+  });
+  log.info('Receipt written; waiting before the follow-up', { receiptPath, delay: FOLLOW_UP_DELAY });
+  await sleep(FOLLOW_UP_DELAY);
+  await sendFollowUp({ workflowId: workflowInfo().workflowId, customer: request.customer });
+  log.info('Booking complete');
+  return { confirmation, receiptPath };
+}

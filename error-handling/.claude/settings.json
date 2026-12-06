@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run check:*)",
+      "Bash(node --version)",
+      "Bash(temporal --version)",
+      "Bash(temporal workflow list:*)",
+      "Bash(temporal workflow describe:*)",
+      "Bash(temporal workflow show:*)",
+      "Bash(temporal task-queue describe:*)",
+      "Bash(npm run typecheck)",
+      "Bash(npm test)",
+      "Bash(npm run status:*)",
+      "Bash(curl \"http://localhost:4545/quote?zone=*\")",
+      "Bash(curl -s localhost:4545/assignments)",
+      "Bash(curl -s localhost:4546/health)",
+      "Bash(curl -s localhost:4546/charges)",
+      "Bash(curl -s \"localhost:4546/charges?reference=*\")"
+    ]
+  }
+}

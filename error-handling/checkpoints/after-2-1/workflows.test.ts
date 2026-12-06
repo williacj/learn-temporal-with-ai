@@ -1,0 +1,51 @@
+// Workflow tests (from Temporal 102). These need no dev server and no helper services.
+import { TestWorkflowEnvironment } from '@temporalio/testing';
+import { Worker } from '@temporalio/worker';
+import assert from 'node:assert';
+import sinon from 'sinon';
+import type * as activities from './activities';
+import { bookDelivery } from './workflows';
+
+describe('bookDelivery', function () {
+  this.timeout(60_000); // the first run downloads the test server
+  let env: TestWorkflowEnvironment;
+
+  before(async () => {
+    env = await TestWorkflowEnvironment.createTimeSkipping();
+  });
+
+  after(async () => {
+    await env?.teardown();
+  });
+
+  it('books, waits, and follows up, using mocked Activities', async () => {
+    const mocks = {
+      getQuote: sinon.stub().resolves({ zone: 'harbor', price: '$8.00', eta: '30 minutes' }),
+      chargeCard: sinon.stub().resolves({ id: 'ch_1', reference: 'test-1', amountCents: 800, replayed: false }),
+      writeReceipt: sinon.stub().resolves('receipts/test-1.txt'),
+      sendFollowUp: sinon.stub().resolves('outbox/test-1.txt'),
+    } satisfies Partial<typeof activities>;
+
+    const worker = await Worker.create({
+      connection: env.nativeConnection,
+      taskQueue: 'test',
+      workflowsPath: require.resolve('./workflows'),
+      activities: mocks,
+    });
+
+    const started = Date.now();
+    const result = await worker.runUntil(
+      env.client.workflow.execute(bookDelivery, {
+        workflowId: 'test-1',
+        taskQueue: 'test',
+        args: [{ customer: 'Ada', zone: 'harbor' }],
+      }),
+    );
+
+    assert.strictEqual(result.receiptPath, 'receipts/test-1.txt');
+    assert.match(result.confirmation, /costs \$8\.00/);
+    assert.ok(mocks.getQuote.calledOnceWithExactly({ zone: 'harbor' }));
+    assert.ok(mocks.sendFollowUp.calledOnce);
+    console.log(`      (the 30-second timer took ${Date.now() - started} ms)`);
+  });
+});
