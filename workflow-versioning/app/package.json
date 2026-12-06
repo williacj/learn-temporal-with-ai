@@ -1,0 +1,35 @@
+{
+  "name": "parcel-pigeon",
+  "version": "2.0.0",
+  "private": true,
+  "description": "The app you extend in Learn Temporal with AI (Versioning Workflows)",
+  "scripts": {
+    "worker": "ts-node src/worker.ts",
+    "client": "ts-node src/client.ts",
+    "status": "ts-node src/status.ts",
+    "replay-check": "ts-node src/replay-check.ts",
+    "courier": "node courier-service/server.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "mocha --exit --require ts-node/register --require ./src/test-setup.ts 'src/**/*.test.ts'",
+    "build": "tsc && node lib/bundle.js",
+    "start:prod": "NODE_ENV=production node lib/worker.js",
+    "check": "node scripts/check-setup.mjs"
+  },
+  "dependencies": {
+    "@temporalio/activity": "1.27.0",
+    "@temporalio/client": "1.27.0",
+    "@temporalio/worker": "1.27.0",
+    "@temporalio/workflow": "1.27.0"
+  },
+  "devDependencies": {
+    "@temporalio/testing": "1.27.0",
+    "@tsconfig/node22": "^22.0.0",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^22.9.0",
+    "@types/sinon": "^21.0.0",
+    "mocha": "^11.7.0",
+    "sinon": "^21.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.0"
+  }
+}
