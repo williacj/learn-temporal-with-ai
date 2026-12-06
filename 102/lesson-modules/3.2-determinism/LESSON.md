@@ -86,6 +86,8 @@ this is the Workflow Task failure from lesson 1.2: Temporal waits for a fix.
 DO (learner): terminate it, since the fix would be to remove the line anyway:
 `temporal workflow terminate --workflow-id greet-env --reason "Workflow code used process.env"`.
 Then put `greetCustomer` back to the one-line version.
+No need to restart the Worker yet: Step 4 changes `workflows.ts` again and restarts it before
+anything runs `greetCustomer`.
 
 ## Step 4: Experiment 2, a Node module
 
