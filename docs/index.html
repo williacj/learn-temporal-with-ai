@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Learn Temporal with AI: unofficial hands-on courses</title>
-<meta name="description" content="Unofficial, hands-on Temporal 101 and 102 courses in TypeScript, taught one idea at a time by the AI coding tool in your terminal.">
+<meta name="description" content="Unofficial, hands-on Temporal courses in TypeScript (101, 102, and six follow-on courses), taught one idea at a time by the AI coding tool in your terminal.">
 <style>
   :root {
     --bg: #fbfaf7;
@@ -99,6 +99,7 @@
   }
   .card h3 { margin-top: 0; }
   .meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 0.6rem; }
+  .meta code { white-space: nowrap; }
   details { margin-top: 0.5rem; }
   summary { cursor: pointer; color: var(--accent); font-weight: 600; font-size: 0.95rem; }
   ol.lessons { padding-left: 0; list-style: none; margin: 0.6rem 0 0; font-size: 0.93rem; }
@@ -146,15 +147,15 @@ cd learn-temporal-with-ai/101
 npm run check --prefix app    # checks your setup; changes nothing</code></pre>
   </li>
   <li><strong>Start the first lesson</strong>
-    Open your AI tool <em>inside the course folder</em> (<code>101</code> or <code>102</code>) and say
+    Open your AI tool <em>inside the course folder</em> (such as <code>101</code>) and say
     <strong>start lesson 1.1</strong>. In Claude Code, <code>/start-1-1</code> works too. To come back
     later, open it in the same folder and say "start lesson" with the next number.</li>
 </ol>
 
 <h2 id="courses">The courses</h2>
-<p>Both use TypeScript and build the same app, for a fictional same-day courier called Parcel Pigeon.
-New to Temporal? Start with 101. Took Temporal 101 elsewhere? You can start with 102; its first
-lesson has a short catch-up.</p>
+<p>All eight use TypeScript and build the same app, for a fictional same-day courier called Parcel
+Pigeon. New to Temporal? Start with 101. Took Temporal 101 elsewhere? You can start with 102; its
+first lesson has a short catch-up.</p>
 
 <div class="cards">
   <section class="card">
@@ -204,6 +205,129 @@ lesson has a short catch-up.</p>
   </section>
 </div>
 
+<h2 id="after-102">After 102</h2>
+<p>Six more courses each start from 102&rsquo;s finished app and don&rsquo;t depend on each other,
+so take them in any order. If you have no preference, go in the order shown. Each first lesson has
+a short catch-up if you learned 102&rsquo;s material elsewhere.</p>
+
+<div class="cards">
+  <section class="card">
+    <h3>Interacting with Workflows</h3>
+    <p class="meta">About 4.5 hours · 13 lessons · folder <code>interacting</code></p>
+    <p>Signals, Queries, custom Search Attributes, cancellation and Cancellation Scopes, Heartbeats, and asynchronous Activity completion.</p>
+    <details>
+      <summary>Lessons</summary>
+      <ol class="lessons">
+        <li><span>1.1</span>Welcome and setup</li>
+        <li><span>2.1</span>Signals: a delivery you can mark done</li>
+        <li><span>2.2</span>Changing a booking in flight</li>
+        <li><span>2.3</span>Business accounts</li>
+        <li><span>2.4</span>Bookings that report back</li>
+        <li><span>3.1</span>Queries: where is my parcel?</li>
+        <li><span>4.1</span>Finding bookings</li>
+        <li><span>4.2</span>Tracking a booking&rsquo;s stage</li>
+        <li><span>5.1</span>Canceling a booking</li>
+        <li><span>5.2</span>Waiting for a courier: heartbeats</li>
+        <li><span>5.3</span>Giving up on a courier: Cancellation Scopes</li>
+        <li><span>6.1</span>Let the courier answer</li>
+        <li><span>6.2</span>Wrap-up</li>
+      </ol>
+    </details>
+  </section>
+  <section class="card">
+    <h3>Crafting an Error Handling Strategy</h3>
+    <p class="meta">About 4 hours · 11 lessons · folder <code>error-handling</code></p>
+    <p>Kinds of failure, <code>ApplicationFailure</code>, Retry Policies and timeouts, idempotency, Heartbeats, and undoing work with the Saga pattern.</p>
+    <details>
+      <summary>Lessons</summary>
+      <ol class="lessons">
+        <li><span>1.1</span>Welcome and setup</li>
+        <li><span>1.2</span>What can go wrong</li>
+        <li><span>2.1</span>Errors from Activities</li>
+        <li><span>2.2</span>Handling errors in the Workflow</li>
+        <li><span>3.1</span>Retry Policies</li>
+        <li><span>3.2</span>Timeouts</li>
+        <li><span>3.3</span>Charged twice: idempotency</li>
+        <li><span>3.4</span>Heartbeats</li>
+        <li><span>4.1</span>Undoing work: the Saga pattern</li>
+        <li><span>4.2</span>Canceling a booking</li>
+        <li><span>4.3</span>Wrap-up</li>
+      </ol>
+    </details>
+  </section>
+  <section class="card">
+    <h3>Versioning Workflows</h3>
+    <p class="meta">About 2 hours 40 minutes · 7 lessons · folder <code>workflow-versioning</code></p>
+    <p>Which changes need versioning, a new Workflow Type, patching and retiring a patch, and replay testing before every deploy.</p>
+    <details>
+      <summary>Lessons</summary>
+      <ol class="lessons">
+        <li><span>1.1</span>Welcome and setup</li>
+        <li><span>1.2</span>Which changes need versioning?</li>
+        <li><span>2.1</span>A new Workflow Type</li>
+        <li><span>2.2</span>Patching a running Workflow</li>
+        <li><span>2.3</span>Retiring a patch</li>
+        <li><span>3.1</span>Replay before you deploy</li>
+        <li><span>3.2</span>Choosing a strategy</li>
+      </ol>
+    </details>
+  </section>
+  <section class="card">
+    <h3>Worker Versioning</h3>
+    <p class="meta">About 2 hours · 6 lessons · folder <code>worker-versioning</code></p>
+    <p>Worker Deployments and Versions, Pinned and Auto-Upgrade Workflows, ramping a new version, and rolling back.</p>
+    <details>
+      <summary>Lessons</summary>
+      <ol class="lessons">
+        <li><span>1.1</span>Welcome and setup</li>
+        <li><span>1.2</span>Why Worker Versioning?</li>
+        <li><span>2.1</span>Versioned Workers</li>
+        <li><span>2.2</span>Two versions at once</li>
+        <li><span>2.3</span>Test, ramp, and rescue</li>
+        <li><span>3.1</span>Choosing a strategy</li>
+      </ol>
+    </details>
+  </section>
+  <section class="card">
+    <h3>Securing Application Data</h3>
+    <p class="meta">About 3 hours 45 minutes · 11 lessons · folder <code>securing-data</code></p>
+    <p>Data Converters, encrypting and compressing payloads, a Codec Server for the CLI and Web UI, what stays unencrypted, and key rotation.</p>
+    <details>
+      <summary>Lessons</summary>
+      <ol class="lessons">
+        <li><span>1.1</span>Welcome and setup</li>
+        <li><span>1.2</span>What the Temporal Service sees</li>
+        <li><span>2.1</span>A custom payload converter</li>
+        <li><span>2.2</span>Encrypting payloads</li>
+        <li><span>2.3</span>Compression and size limits</li>
+        <li><span>3.1</span>A Codec Server</li>
+        <li><span>3.2</span>The Web UI, CORS, and access</li>
+        <li><span>3.3</span>Errors leak too</li>
+        <li><span>3.4</span>What stays plain</li>
+        <li><span>4.1</span>Rotating keys</li>
+        <li><span>4.2</span>Wrap-up</li>
+      </ol>
+    </details>
+  </section>
+  <section class="card">
+    <h3>Introduction to Temporal Cloud</h3>
+    <p class="meta">About 3 hours · 7 lessons · needs your own Temporal Cloud account · folder <code>cloud-intro</code></p>
+    <p>Namespaces, API keys, the CLI and the app on Temporal Cloud, finding Workflows, and a tour of account administration.</p>
+    <details>
+      <summary>Lessons</summary>
+      <ol class="lessons">
+        <li><span>1.1</span>Welcome and setup</li>
+        <li><span>1.2</span>What Cloud runs, and Namespaces</li>
+        <li><span>2.1</span>API keys, and the CLI on Cloud</li>
+        <li><span>2.2</span>Parcel Pigeon on Cloud</li>
+        <li><span>2.3</span>Finding bookings on Cloud</li>
+        <li><span>3.1</span>The account: people and access</li>
+        <li><span>3.2</span>Metrics, audit logs, and usage</li>
+      </ol>
+    </details>
+  </section>
+</div>
+
 <h2 id="how">How a lesson works</h2>
 <p>Each lesson is a script your AI tool follows: what to explain, where to stop and wait for you,
 what to have you predict, and how to check your work. Choose <strong>You drive</strong> (you type
@@ -217,7 +341,7 @@ in the course folder.</p>
   <tr><td><code>command not found</code> after installing</td><td>Open a new terminal window.</td></tr>
   <tr><td>The check says Node.js is too old</td><td>Install the current LTS from <a href="https://nodejs.org">nodejs.org</a>.</td></tr>
   <tr><td>Port 7233 already in use</td><td>A Temporal dev server is probably already running. Use it, or stop it with Ctrl+C in its terminal.</td></tr>
-  <tr><td>The tutor doesn't seem to know the course</td><td>Open your AI tool inside <code>101</code> or <code>102</code>, not the top folder.</td></tr>
+  <tr><td>The tutor doesn't seem to know the course</td><td>Open your AI tool inside a course folder, such as <code>101</code>, not the top folder.</td></tr>
 </table>
 <p>More in the <a href="https://github.com/williacj/learn-temporal-with-ai/blob/main/GETTING-STARTED.md">full getting-started guide</a>.</p>
 

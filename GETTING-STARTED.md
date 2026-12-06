@@ -42,18 +42,19 @@ Don't start any servers. When the check passes, tell me how to open you in the 1
 can start lesson 1.1.
 ```
 
-Use `102` instead of `101` if you've already taken Temporal 101.
+Use `102` instead of `101` if you've already taken Temporal 101, or another course folder (see
+"Which course first?" below) if you've taken 102.
 
 ### Option B: do it yourself
 
 ```bash
 git clone https://github.com/williacj/learn-temporal-with-ai
-cd learn-temporal-with-ai/101        # or 102
+cd learn-temporal-with-ai/101        # or 102, interacting, ...
 npm run check --prefix app
 ```
 
 No Git? On the repository's GitHub page, click **Code**, then **Download ZIP**, unzip it, and
-`cd` into the `101` (or `102`) folder inside it.
+`cd` into the `101` folder (or another course's folder) inside it.
 
 ## 4. Check your setup
 
@@ -90,9 +91,22 @@ the next number, or just say hello. Your progress is kept in `PROGRESS.md` in th
 
 ## Which course first?
 
-- **New to Temporal:** start with `101`.
+- **New to Temporal:** start with `101`, then take `102`.
 - **Took Temporal 101 somewhere else**, such as at [learn.temporal.io](https://learn.temporal.io):
   you can start with `102`. Its first lesson has a short catch-up on the starting app.
+- **Finished 102** (here or elsewhere): the other six courses each start from 102's finished app
+  and don't depend on each other, so pick by interest. If you have no preference, this order works:
+
+  | Folder | Course | Time |
+  |---|---|---|
+  | `interacting` | Interacting with Workflows: Signals, Queries, Search Attributes, cancellation | about 4.5 hours |
+  | `error-handling` | Crafting an Error Handling Strategy: failures, retries, timeouts, Sagas | about 4 hours |
+  | `workflow-versioning` | Versioning Workflows: patching and replay testing | about 2 hours 40 minutes |
+  | `worker-versioning` | Worker Versioning: Worker Deployments, Pinned and Auto-Upgrade | about 2 hours |
+  | `securing-data` | Securing Application Data: payload encryption and a Codec Server | about 3 hours 45 minutes |
+  | `cloud-intro` | Introduction to Temporal Cloud (needs your own Temporal Cloud account) | about 3 hours |
+
+  Each first lesson has a short catch-up if you learned 102's material elsewhere.
 
 ## Troubleshooting
 
@@ -111,8 +125,8 @@ Stop that program, or use another port: set `COURIER_PORT=<port>` where you run 
 service and `COURIER_URL=http://localhost:<port>` where you run the Worker. Tell your tutor which
 port you chose.
 
-**The tutor doesn't seem to know the course.** Make sure you opened the AI tool inside `101` or
-`102`, not the top folder. Then say "start lesson 1.1" again.
+**The tutor doesn't seem to know the course.** Make sure you opened the AI tool inside a course
+folder (such as `101` or `102`), not the top folder. Then say "start lesson 1.1" again.
 
 **Something in a lesson doesn't match what you see.** Tell the tutor exactly what you see; it is
 told to check the files and history rather than assume. Versions matter: the apps pin their
@@ -120,8 +134,15 @@ Temporal SDK version, so stick with `npm install` and don't upgrade packages mid
 
 ## Ports the courses use
 
-| Port | What |
-|---|---|
-| 7233 | Temporal dev server |
-| 8233 | Temporal Web UI (http://localhost:8233) |
-| 4545 | The course's pretend courier service |
+| Port | What | Courses |
+|---|---|---|
+| 7233 | Temporal dev server | all (`cloud-intro` also connects to your Temporal Cloud Namespace) |
+| 8233 | Temporal Web UI (http://localhost:8233) | all |
+| 4545 | The course's pretend courier service | all |
+| 4546 | A second helper service: the dispatch board (`interacting`), the payment service (`error-handling`), or the Codec Server (`securing-data`) | those three |
+
+Only one course's services can use these ports at a time. Before starting another course, stop the
+previous course's courier and helper (Ctrl+C in their terminals). Each course's lessons say how
+to start the dev server it needs: `worker-versioning` (from lesson 1.1) and `interacting` (from
+lesson 4.2) start it with extra settings. Each course's check (`npm run check --prefix app`)
+tells you if a port is taken.

@@ -16,8 +16,20 @@ predict, run, break, and fix things.
 |---|---|---|---|
 | [`101/`](101/README.md) | Temporal 101 | Workflows, Activities, Workers, Event History, retries, replay | about 3 hours |
 | [`102/`](102/README.md) | Temporal 102 | Inputs and IDs, timers, determinism, safe deploys, testing, debugging, production builds | about 5 hours |
+| [`interacting/`](interacting/README.md) | Interacting with Workflows | Signals, Queries, Search Attributes, cancellation and Cancellation Scopes, Heartbeats, asynchronous Activity completion | about 4.5 hours |
+| [`error-handling/`](error-handling/README.md) | Crafting an Error Handling Strategy | Failure types, `ApplicationFailure`, Retry Policies, timeouts, idempotency, Heartbeats, the Saga pattern | about 4 hours |
+| [`workflow-versioning/`](workflow-versioning/README.md) | Versioning Workflows | Which changes need versioning, new Workflow Types, patching and retiring patches, replay testing before a deploy | about 2 hours 40 minutes |
+| [`worker-versioning/`](worker-versioning/README.md) | Worker Versioning | Worker Deployments and Versions, Pinned and Auto-Upgrade Workflows, ramping, rollback | about 2 hours |
+| [`securing-data/`](securing-data/README.md) | Securing Application Data | Data Converters, payload encryption, compression, a Codec Server, key rotation | about 3 hours 45 minutes |
+| [`cloud-intro/`](cloud-intro/README.md) | Introduction to Temporal Cloud | Namespaces, API keys, the CLI and the app on Cloud, finding Workflows, account administration | about 3 hours |
 
-Both use TypeScript and continue the same app, for a fictional courier called Parcel Pigeon.
+All use TypeScript and continue the same app, for a fictional courier called Parcel Pigeon.
+
+**Suggested order:** `101`, then `102`. The other six each start from 102's finished app and
+don't depend on each other, so take them in any order; if you have no preference, go
+`interacting`, `error-handling`, `workflow-versioning`, `worker-versioning`, `securing-data`,
+`cloud-intro`. Each one's first lesson has a short catch-up for people who learned 102's material
+elsewhere. `cloud-intro` needs your own Temporal Cloud account.
 
 ## Start
 
@@ -29,7 +41,7 @@ and an AI coding tool for the terminal:
 
 ```bash
 git clone https://github.com/williacj/learn-temporal-with-ai
-cd learn-temporal-with-ai/101     # or 102
+cd learn-temporal-with-ai/101     # or 102, interacting, ...
 npm run check --prefix app        # checks your setup; changes nothing
 claude                            # or: codex, copilot, ...
 ```
