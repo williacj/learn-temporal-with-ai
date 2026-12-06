@@ -1,0 +1,6 @@
+node_modules/
+lib/
+receipts/
+outbox/
+texts/
+histories/

@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run check:*)",
+      "Bash(node --version)",
+      "Bash(temporal --version)",
+      "Bash(temporal workflow list:*)",
+      "Bash(temporal workflow describe:*)",
+      "Bash(temporal workflow show:*)",
+      "Bash(temporal worker list)",
+      "Bash(temporal worker deployment list)",
+      "Bash(temporal worker deployment describe:*)",
+      "Bash(temporal worker deployment describe-version:*)",
+      "Bash(npm run typecheck)",
+      "Bash(npm test)",
+      "Bash(npm run status:*)",
+      "Bash(curl \"http://localhost:4545/quote?zone=*\")",
+      "Bash(curl \"http://localhost:4545/zones\")"
+    ]
+  }
+}
