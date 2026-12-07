@@ -437,6 +437,10 @@ what to have you predict, and how to check your work. Choose <strong>You drive</
 the code and run the commands) or <strong>I drive</strong> (the tutor edits, you predict and
 review) at the start, and switch any time. Your progress is saved in a <code>PROGRESS.md</code> file
 in the course folder.</p>
+<p><strong>Your AI tool works on your own machine.</strong> Depending on the mode and your tool&rsquo;s
+permission settings, it edits files and runs commands such as <code>npm</code>, <code>temporal</code>,
+and the course&rsquo;s local servers. The lessons keep it to the course folder, but an AI can still get things wrong: keep your tool&rsquo;s approval prompts on,
+read what it asks to run before you allow it, and never paste passwords or API keys into the chat.</p>
 
 <h2 id="help">If something goes wrong</h2>
 <table>
@@ -446,7 +450,9 @@ in the course folder.</p>
   <tr><td>Port 7233 already in use</td><td>A Temporal dev server is probably already running. Use it, or stop it with Ctrl+C in its terminal.</td></tr>
   <tr><td>The tutor doesn't seem to know the course</td><td>Open your AI tool inside a course folder, such as <code>101</code>, not the top folder.</td></tr>
 </table>
-<p>More in the <a href="https://github.com/williacj/learn-temporal-with-ai/blob/main/GETTING-STARTED.md">full getting-started guide</a>.</p>
+<p>More in the <a href="https://github.com/williacj/learn-temporal-with-ai/blob/main/GETTING-STARTED.md">full getting-started guide</a>.
+Found a mistake in a lesson? <a href="https://github.com/williacj/learn-temporal-with-ai/issues">Open an issue</a> with the course, lesson and step,
+your AI tool, and what you saw. Leave out API keys and anything else private.</p>
 
 <p>Built and tested on macOS. Linux should work the same way; Windows hasn't been tested.</p>
 

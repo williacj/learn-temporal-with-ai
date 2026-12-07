@@ -104,6 +104,13 @@ under way.
 **Coming back later:** open your AI tool in the same course folder and say "start lesson" with
 the next number, or just say hello. Your progress is kept in `PROGRESS.md` in the course folder.
 
+**Your AI tool works on your own machine.** The tutor is an AI following the lesson's script: it
+reads the course files and, depending on the mode you pick and your tool's permission settings,
+edits files and runs commands such as `npm`, `temporal`, and the course's local servers. The
+lessons keep it to the course folder, but an AI can still get things wrong:
+keep your tool's approval prompts on, read what it asks to run before you allow it, and never
+paste passwords or API keys into the chat.
+
 ## Which course first?
 
 - **New to Temporal:** start with `101`, then take `102`.
@@ -146,6 +153,10 @@ folder (such as `101` or `102`), not the top folder. Then say "start lesson 1.1"
 **Something in a lesson doesn't match what you see.** Tell the tutor exactly what you see; it is
 told to check the files and history rather than assume. Versions matter: the apps pin their
 Temporal SDK version, so stick with `npm install` and don't upgrade packages mid-course.
+
+**Still stuck, or found a mistake in a lesson?** [Open an issue](https://github.com/williacj/learn-temporal-with-ai/issues) with the course folder,
+the lesson and step, your AI tool, your operating system, and what you saw (paste the error text).
+Leave out API keys, Temporal Cloud account details, and anything else private.
 
 ## Ports the courses use
 

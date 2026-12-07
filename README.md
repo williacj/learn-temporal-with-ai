@@ -49,6 +49,19 @@ claude                            # or: codex, copilot, ...
 Then say **start lesson 1.1**. Open the AI tool inside a course folder, not here at the root: each
 course's instructions live in its own folder.
 
+**Your AI tool works on your own machine.** The tutor is an AI following the lesson's script: it
+reads the course files and, depending on the mode you pick and your tool's permission settings,
+edits files and runs commands such as `npm`, `temporal`, and the course's local servers. The
+lessons keep it to the course folder, but an AI can still get things wrong:
+keep your tool's approval prompts on, read what it asks to run before you allow it, and never
+paste passwords or API keys into the chat.
+
+## Problems and feedback
+
+Found a mistake, or a lesson that doesn't match what you see? [Open an issue](https://github.com/williacj/learn-temporal-with-ai/issues) with the
+course folder, the lesson and step, your AI tool, your operating system, and what you saw (paste
+the error text). Leave out API keys, Temporal Cloud account details, and anything else private.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
