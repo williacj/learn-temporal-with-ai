@@ -34,7 +34,7 @@ elsewhere. `cloud-intro` needs your own Temporal Cloud account.
 ## Start
 
 **New here? Follow [GETTING-STARTED.md](GETTING-STARTED.md)**: installing the tools, getting the
-course, a setup check, and troubleshooting, in about 15 minutes.
+courses, a setup check for the course you pick, and troubleshooting, in about 15 minutes.
 
 The short version, if you have Node.js 20.3+, the [Temporal CLI](https://docs.temporal.io/cli#install),
 and an AI coding tool for the terminal:

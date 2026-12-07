@@ -90,6 +90,9 @@
     border: 0; border-radius: 7px; padding: 0.35rem 0.75rem; cursor: pointer;
   }
   .copy:focus-visible { outline: 3px solid var(--accent-soft); outline-offset: 2px; }
+  .card pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 0.82em; padding: 0.75rem 0.85rem; }
+  .card .prompt pre { padding-right: 0.85rem; padding-top: 2.6rem; }
+  .card details p { margin: 0.5rem 0; font-size: 0.93rem; }
   .cards { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); }
   .card {
     background: var(--surface);
@@ -135,17 +138,21 @@
     <a href="https://github.com/openai/codex">Codex CLI</a>,
     <a href="https://github.com/github/copilot-cli">GitHub Copilot CLI</a>, or a similar tool that
     reads <code>AGENTS.md</code>.</li>
-  <li><strong>Get the course</strong>
-    The easy way: make an empty folder, open your AI tool in it, and paste this.
+  <li><strong>Get the courses</strong>
+    All eight courses are in one repository, one folder each. The easy way: make an empty folder,
+    open your AI tool in it, and paste this.
     <div class="prompt">
-      <pre><code id="prompt-text">Clone https://github.com/williacj/learn-temporal-with-ai into this folder. Then run "npm run check --prefix app" in its 101 folder and help me install anything it marks FAIL. Don't start any servers. When the check passes, tell me how to open you in the 101 folder so I can start lesson 1.1.</code></pre>
+      <pre><code id="prompt-text">Clone https://github.com/williacj/learn-temporal-with-ai into this folder. Don't run anything else or start any servers. When it's done, list the course folders it holds.</code></pre>
       <button class="copy" type="button" data-copy="prompt-text">Copy</button>
     </div>
     Or do it yourself:
-<pre><code>git clone https://github.com/williacj/learn-temporal-with-ai
-cd learn-temporal-with-ai/101
-npm run check --prefix app    # checks your setup; changes nothing</code></pre>
+<pre><code>git clone https://github.com/williacj/learn-temporal-with-ai</code></pre>
   </li>
+  <li><strong>Set up a course</strong>
+    Under the course you want below (new to Temporal: <a href="#course-101">101</a>), open
+    <strong>Get the course</strong> and paste its prompt into your AI tool, from the same folder as
+    before. It checks your setup for that course and helps you install anything missing. (It clones
+    the repository too, if you skipped step 2.)</li>
   <li><strong>Start the first lesson</strong>
     Open your AI tool <em>inside the course folder</em> (such as <code>101</code>) and say
     <strong>start lesson 1.1</strong>. In Claude Code, <code>/start-1-1</code> works too. To come back
@@ -158,10 +165,22 @@ Pigeon. New to Temporal? Start with 101. Took Temporal 101 elsewhere? You can st
 first lesson has a short catch-up.</p>
 
 <div class="cards">
-  <section class="card">
+  <section class="card" id="course-101">
     <h3>Temporal 101</h3>
     <p class="meta">About 3 hours · 10 lessons, plus an optional Temporal Cloud lesson</p>
     <p>Workflows, Activities, Workers, Event History, retries, and replay.</p>
+    <details>
+      <summary>Get the course</summary>
+      <p>In the folder you cloned into (or an empty one), open your AI tool and paste this:</p>
+      <div class="prompt">
+        <pre><code id="prompt-101">If there's no learn-temporal-with-ai folder here, clone https://github.com/williacj/learn-temporal-with-ai into this folder. Then run "npm run check --prefix app" in its 101 folder and help me install anything it marks FAIL. Don't start any servers. When the check passes, tell me how to open you in the 101 folder so I can start lesson 1.1.</code></pre>
+        <button class="copy" type="button" data-copy="prompt-101">Copy</button>
+      </div>
+      <p>Or do it yourself, after cloning:</p>
+<pre><code>cd learn-temporal-with-ai/101
+# checks your setup; changes nothing
+npm run check --prefix app</code></pre>
+    </details>
     <details>
       <summary>Lessons</summary>
       <ol class="lessons">
@@ -179,11 +198,23 @@ first lesson has a short catch-up.</p>
       </ol>
     </details>
   </section>
-  <section class="card">
+  <section class="card" id="course-102">
     <h3>Temporal 102</h3>
     <p class="meta">About 5 hours · 13 lessons</p>
     <p>Inputs and IDs, durable timers, determinism, a bad deploy and how to recover, testing,
     debugging, and production builds.</p>
+    <details>
+      <summary>Get the course</summary>
+      <p>In the folder you cloned into (or an empty one), open your AI tool and paste this:</p>
+      <div class="prompt">
+        <pre><code id="prompt-102">If there's no learn-temporal-with-ai folder here, clone https://github.com/williacj/learn-temporal-with-ai into this folder. Then run "npm run check --prefix app" in its 102 folder and help me install anything it marks FAIL. Don't start any servers. When the check passes, tell me how to open you in the 102 folder so I can start lesson 1.1.</code></pre>
+        <button class="copy" type="button" data-copy="prompt-102">Copy</button>
+      </div>
+      <p>Or do it yourself, after cloning:</p>
+<pre><code>cd learn-temporal-with-ai/102
+# checks your setup; changes nothing
+npm run check --prefix app</code></pre>
+    </details>
     <details>
       <summary>Lessons</summary>
       <ol class="lessons">
@@ -211,10 +242,22 @@ so take them in any order. If you have no preference, go in the order shown. Eac
 a short catch-up if you learned 102&rsquo;s material elsewhere.</p>
 
 <div class="cards">
-  <section class="card">
+  <section class="card" id="course-interacting">
     <h3>Interacting with Workflows</h3>
     <p class="meta">About 4.5 hours · 13 lessons · folder <code>interacting</code></p>
     <p>Signals, Queries, custom Search Attributes, cancellation and Cancellation Scopes, Heartbeats, and asynchronous Activity completion.</p>
+    <details>
+      <summary>Get the course</summary>
+      <p>In the folder you cloned into (or an empty one), open your AI tool and paste this:</p>
+      <div class="prompt">
+        <pre><code id="prompt-interacting">If there's no learn-temporal-with-ai folder here, clone https://github.com/williacj/learn-temporal-with-ai into this folder. Then run "npm run check --prefix app" in its interacting folder and help me install anything it marks FAIL. Don't start any servers. When the check passes, tell me how to open you in the interacting folder so I can start lesson 1.1.</code></pre>
+        <button class="copy" type="button" data-copy="prompt-interacting">Copy</button>
+      </div>
+      <p>Or do it yourself, after cloning:</p>
+<pre><code>cd learn-temporal-with-ai/interacting
+# checks your setup; changes nothing
+npm run check --prefix app</code></pre>
+    </details>
     <details>
       <summary>Lessons</summary>
       <ol class="lessons">
@@ -234,10 +277,22 @@ a short catch-up if you learned 102&rsquo;s material elsewhere.</p>
       </ol>
     </details>
   </section>
-  <section class="card">
+  <section class="card" id="course-error-handling">
     <h3>Crafting an Error Handling Strategy</h3>
     <p class="meta">About 4 hours · 11 lessons · folder <code>error-handling</code></p>
     <p>Kinds of failure, <code>ApplicationFailure</code>, Retry Policies and timeouts, idempotency, Heartbeats, and undoing work with the Saga pattern.</p>
+    <details>
+      <summary>Get the course</summary>
+      <p>In the folder you cloned into (or an empty one), open your AI tool and paste this:</p>
+      <div class="prompt">
+        <pre><code id="prompt-error-handling">If there's no learn-temporal-with-ai folder here, clone https://github.com/williacj/learn-temporal-with-ai into this folder. Then run "npm run check --prefix app" in its error-handling folder and help me install anything it marks FAIL. Don't start any servers. When the check passes, tell me how to open you in the error-handling folder so I can start lesson 1.1.</code></pre>
+        <button class="copy" type="button" data-copy="prompt-error-handling">Copy</button>
+      </div>
+      <p>Or do it yourself, after cloning:</p>
+<pre><code>cd learn-temporal-with-ai/error-handling
+# checks your setup; changes nothing
+npm run check --prefix app</code></pre>
+    </details>
     <details>
       <summary>Lessons</summary>
       <ol class="lessons">
@@ -255,10 +310,22 @@ a short catch-up if you learned 102&rsquo;s material elsewhere.</p>
       </ol>
     </details>
   </section>
-  <section class="card">
+  <section class="card" id="course-workflow-versioning">
     <h3>Versioning Workflows</h3>
     <p class="meta">About 2 hours 40 minutes · 7 lessons · folder <code>workflow-versioning</code></p>
     <p>Which changes need versioning, a new Workflow Type, patching and retiring a patch, and replay testing before every deploy.</p>
+    <details>
+      <summary>Get the course</summary>
+      <p>In the folder you cloned into (or an empty one), open your AI tool and paste this:</p>
+      <div class="prompt">
+        <pre><code id="prompt-workflow-versioning">If there's no learn-temporal-with-ai folder here, clone https://github.com/williacj/learn-temporal-with-ai into this folder. Then run "npm run check --prefix app" in its workflow-versioning folder and help me install anything it marks FAIL. Don't start any servers. When the check passes, tell me how to open you in the workflow-versioning folder so I can start lesson 1.1.</code></pre>
+        <button class="copy" type="button" data-copy="prompt-workflow-versioning">Copy</button>
+      </div>
+      <p>Or do it yourself, after cloning:</p>
+<pre><code>cd learn-temporal-with-ai/workflow-versioning
+# checks your setup; changes nothing
+npm run check --prefix app</code></pre>
+    </details>
     <details>
       <summary>Lessons</summary>
       <ol class="lessons">
@@ -272,10 +339,22 @@ a short catch-up if you learned 102&rsquo;s material elsewhere.</p>
       </ol>
     </details>
   </section>
-  <section class="card">
+  <section class="card" id="course-worker-versioning">
     <h3>Worker Versioning</h3>
     <p class="meta">About 2 hours · 6 lessons · folder <code>worker-versioning</code></p>
     <p>Worker Deployments and Versions, Pinned and Auto-Upgrade Workflows, ramping a new version, and rolling back.</p>
+    <details>
+      <summary>Get the course</summary>
+      <p>In the folder you cloned into (or an empty one), open your AI tool and paste this:</p>
+      <div class="prompt">
+        <pre><code id="prompt-worker-versioning">If there's no learn-temporal-with-ai folder here, clone https://github.com/williacj/learn-temporal-with-ai into this folder. Then run "npm run check --prefix app" in its worker-versioning folder and help me install anything it marks FAIL. Don't start any servers. When the check passes, tell me how to open you in the worker-versioning folder so I can start lesson 1.1.</code></pre>
+        <button class="copy" type="button" data-copy="prompt-worker-versioning">Copy</button>
+      </div>
+      <p>Or do it yourself, after cloning:</p>
+<pre><code>cd learn-temporal-with-ai/worker-versioning
+# checks your setup; changes nothing
+npm run check --prefix app</code></pre>
+    </details>
     <details>
       <summary>Lessons</summary>
       <ol class="lessons">
@@ -288,10 +367,22 @@ a short catch-up if you learned 102&rsquo;s material elsewhere.</p>
       </ol>
     </details>
   </section>
-  <section class="card">
+  <section class="card" id="course-securing-data">
     <h3>Securing Application Data</h3>
     <p class="meta">About 3 hours 45 minutes · 11 lessons · folder <code>securing-data</code></p>
     <p>Data Converters, encrypting and compressing payloads, a Codec Server for the CLI and Web UI, what stays unencrypted, and key rotation.</p>
+    <details>
+      <summary>Get the course</summary>
+      <p>In the folder you cloned into (or an empty one), open your AI tool and paste this:</p>
+      <div class="prompt">
+        <pre><code id="prompt-securing-data">If there's no learn-temporal-with-ai folder here, clone https://github.com/williacj/learn-temporal-with-ai into this folder. Then run "npm run check --prefix app" in its securing-data folder and help me install anything it marks FAIL. Don't start any servers. When the check passes, tell me how to open you in the securing-data folder so I can start lesson 1.1.</code></pre>
+        <button class="copy" type="button" data-copy="prompt-securing-data">Copy</button>
+      </div>
+      <p>Or do it yourself, after cloning:</p>
+<pre><code>cd learn-temporal-with-ai/securing-data
+# checks your setup; changes nothing
+npm run check --prefix app</code></pre>
+    </details>
     <details>
       <summary>Lessons</summary>
       <ol class="lessons">
@@ -309,10 +400,22 @@ a short catch-up if you learned 102&rsquo;s material elsewhere.</p>
       </ol>
     </details>
   </section>
-  <section class="card">
+  <section class="card" id="course-cloud-intro">
     <h3>Introduction to Temporal Cloud</h3>
     <p class="meta">About 3 hours · 7 lessons · needs your own Temporal Cloud account · folder <code>cloud-intro</code></p>
     <p>Namespaces, API keys, the CLI and the app on Temporal Cloud, finding Workflows, and a tour of account administration.</p>
+    <details>
+      <summary>Get the course</summary>
+      <p>In the folder you cloned into (or an empty one), open your AI tool and paste this:</p>
+      <div class="prompt">
+        <pre><code id="prompt-cloud-intro">If there's no learn-temporal-with-ai folder here, clone https://github.com/williacj/learn-temporal-with-ai into this folder. Then run "npm run check --prefix app" in its cloud-intro folder and help me install anything it marks FAIL. Don't start any servers. When the check passes, tell me how to open you in the cloud-intro folder so I can start lesson 1.1.</code></pre>
+        <button class="copy" type="button" data-copy="prompt-cloud-intro">Copy</button>
+      </div>
+      <p>Or do it yourself, after cloning:</p>
+<pre><code>cd learn-temporal-with-ai/cloud-intro
+# checks your setup; changes nothing
+npm run check --prefix app</code></pre>
+    </details>
     <details>
       <summary>Lessons</summary>
       <ol class="lessons">

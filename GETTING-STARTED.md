@@ -1,7 +1,7 @@
 # Getting started
 
 From nothing to your first lesson in about 15 minutes. You'll install a few tools, get the
-course, check your setup, and then talk to your tutor.
+courses, check your setup for one, and then talk to your tutor.
 
 The courses were built and tested on macOS. Linux should work the same way. Windows hasn't been
 tested; if you try it, use PowerShell or Windows Terminal.
@@ -27,36 +27,51 @@ You need four things. Check each one with the command shown; if it prints a vers
 
 After installing something, **open a new terminal window** so it can find the new command.
 
-## 3. Get the course
+## 3. Get the courses
 
-Pick one.
+All eight courses are in one repository, one folder each. Pick one way to get it.
 
 ### Option A: let your AI tool do it
 
 Make an empty folder, open your AI tool in it, and paste this:
 
 ```text
-Clone https://github.com/williacj/learn-temporal-with-ai into this folder. Then run
-"npm run check --prefix app" in its 101 folder and help me install anything it marks FAIL.
-Don't start any servers. When the check passes, tell me how to open you in the 101 folder so I
-can start lesson 1.1.
+Clone https://github.com/williacj/learn-temporal-with-ai into this folder. Don't run anything
+else or start any servers. When it's done, list the course folders it holds.
 ```
-
-Use `102` instead of `101` if you've already taken Temporal 101, or another course folder (see
-"Which course first?" below) if you've taken 102.
 
 ### Option B: do it yourself
 
 ```bash
 git clone https://github.com/williacj/learn-temporal-with-ai
+```
+
+No Git? On the repository's GitHub page, click **Code**, then **Download ZIP**, and unzip it.
+The unzipped folder is called `learn-temporal-with-ai-main`; use that name wherever step 4 says
+`learn-temporal-with-ai`.
+
+## 4. Check your setup for a course
+
+Pick a course folder (see "Which course first?" below; new to Temporal: `101`). Then, from the
+same folder as in step 3, paste this into your AI tool, with your course's folder in place of
+`101` both times. (The course page, [docs/index.html](docs/index.html), has this prompt ready to
+copy for each course under **Get the course**. It also clones the repository, if you skipped
+step 3.)
+
+```text
+If there's no learn-temporal-with-ai folder here, clone
+https://github.com/williacj/learn-temporal-with-ai into this folder. Then run
+"npm run check --prefix app" in its 101 folder and help me install anything it marks FAIL.
+Don't start any servers. When the check passes, tell me how to open you in the 101 folder so I
+can start lesson 1.1.
+```
+
+Or do it yourself:
+
+```bash
 cd learn-temporal-with-ai/101        # or 102, interacting, ...
 npm run check --prefix app
 ```
-
-No Git? On the repository's GitHub page, click **Code**, then **Download ZIP**, unzip it, and
-`cd` into the `101` folder (or another course's folder) inside it.
-
-## 4. Check your setup
 
 `npm run check --prefix app`, run inside a course folder, checks everything the course needs. It
 only looks; it doesn't start or change anything.
