@@ -33,6 +33,9 @@ elsewhere. `cloud-intro` needs your own Temporal Cloud account.
 
 ## Start
 
+**Course site:** [williacj.github.io/learn-temporal-with-ai](https://williacj.github.io/learn-temporal-with-ai/),
+with a copy-and-paste setup prompt for each course.
+
 **New here? Follow [GETTING-STARTED.md](GETTING-STARTED.md)**: installing the tools, getting the
 courses, a setup check for the course you pick, and troubleshooting, in about 15 minutes.
 

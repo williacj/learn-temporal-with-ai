@@ -54,8 +54,8 @@ The unzipped folder is called `learn-temporal-with-ai-main`; use that name where
 
 Pick a course folder (see "Which course first?" below; new to Temporal: `101`). Then, from the
 same folder as in step 3, paste this into your AI tool, with your course's folder in place of
-`101` both times. (The course page, [docs/index.html](docs/index.html), has this prompt ready to
-copy for each course under **Get the course**. It also clones the repository, if you skipped
+`101` both times. (The [course site](https://williacj.github.io/learn-temporal-with-ai/) has this prompt
+ready to copy for each course under **Get the course**. It also clones the repository, if you skipped
 step 3.)
 
 ```text
