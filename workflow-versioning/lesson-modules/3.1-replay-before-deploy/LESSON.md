@@ -3,7 +3,7 @@
 **Covers (Versioning Workflows):** Testing many histories with `Worker.runReplayHistories`, a
 per-history report, replaying the Workflows that are running right now (`client.workflow.list()`
 and `intoHistories()`), shipping a second change with a patch
-**Time:** about 25 minutes
+**Time:** about 15 minutes
 **Starts from:** `checkpoints/after-2-3/`, with `app/histories/delivery-order-2302.json` (and 1201
 and 2203 in `app/histories/retired/`); dev server, courier service, and one Worker running.
 **Ends at:** `checkpoints/after-3-1/` (the finished app): `replay.test.ts` rewritten,

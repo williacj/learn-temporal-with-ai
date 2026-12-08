@@ -3,7 +3,7 @@
 **Covers (Crafting an Error Handling Strategy):** What a Retry Policy is, the default policy, a
 custom policy for one Activity, non-retryable error types set by the caller (hands-on exercise 2,
 first part)
-**Time:** about 25 minutes
+**Time:** about 15 minutes
 **Starts from:** `checkpoints/after-2-2/`; all four processes running; payment service in `normal`.
 **Ends at:** `checkpoints/after-3-1/`.
 

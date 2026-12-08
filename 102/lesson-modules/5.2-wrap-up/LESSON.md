@@ -1,7 +1,7 @@
 # Lesson 5.2: Wrap-up
 
 **Covers (Temporal 102):** Course review, self-check, next steps
-**Time:** about 15 minutes
+**Time:** about 10 minutes
 **Starts from:** `checkpoints/after-5-1/`. Processes can be running or not; nothing here needs them.
 **Ends with:** the course complete in `PROGRESS.md`.
 

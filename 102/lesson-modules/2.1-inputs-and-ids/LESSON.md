@@ -2,7 +2,7 @@
 
 **Covers (Temporal 102):** Input parameters and return values, best practices for them, Workflow
 IDs and their uniqueness, Workflow ID Reuse and Conflict Policies, retention
-**Time:** about 25 minutes
+**Time:** about 15 minutes
 **Starts from:** `app/src/` as shipped; dev server, courier service, and Worker running.
 **Ends at:** `checkpoints/after-2-1/`.
 

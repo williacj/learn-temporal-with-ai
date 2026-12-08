@@ -2,7 +2,7 @@
 
 **Covers (Introduction to Temporal Cloud):** Observability for Cloud, the metrics endpoint, an
 overview of usage and how to see it, course conclusion; beyond the class course: audit logs
-**Time:** about 20 minutes
+**Time:** about 10 minutes
 **Starts from:** `checkpoints/after-2-2/`. No processes needed. The Cloud terminal helps for Step 3
 but isn't required.
 **Ends with:** the course complete in `PROGRESS.md`; their terminals back to local; nothing of

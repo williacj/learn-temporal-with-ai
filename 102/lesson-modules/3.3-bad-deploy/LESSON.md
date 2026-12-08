@@ -3,7 +3,7 @@
 **Covers (Temporal 102):** Making changes to Workflow code that break compatibility, the
 non-determinism error, how to spot it, resetting a Workflow Execution, recovering by deploying
 compatible code
-**Time:** about 30 minutes
+**Time:** about 15 minutes
 **Starts from:** `checkpoints/after-2-3/`; dev server, courier service, and one Worker running.
 **Ends at:** `checkpoints/after-2-3/` (the bad change is rolled back).
 

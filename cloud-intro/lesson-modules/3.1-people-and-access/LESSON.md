@@ -3,7 +3,7 @@
 **Covers (Introduction to Temporal Cloud):** Navigating the Cloud UI, getting help, creating and
 managing Namespaces, account roles, adding, editing, and removing users; beyond the class course:
 service accounts, API key and certificate lifecycles
-**Time:** about 25 minutes
+**Time:** about 15 minutes
 **Starts from:** `checkpoints/after-2-2/`. No processes needed; no Cloud access needed.
 **Ends with:** nothing changed anywhere. This lesson is a guided tour from the docs.
 

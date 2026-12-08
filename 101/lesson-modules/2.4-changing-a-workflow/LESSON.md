@@ -1,7 +1,7 @@
 # Lesson 2.4: Changing a Workflow
 
 **Covers (Temporal 101):** Making changes to a Workflow, Restarting the Worker process
-**Time:** about 10 minutes
+**Time:** about 5 minutes
 **Starts from:** `checkpoints/after-2-2/`, dev server and Worker running.
 **Ends at:** `checkpoints/after-2-4/`.
 

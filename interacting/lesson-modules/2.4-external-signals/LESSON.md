@@ -3,7 +3,7 @@
 **Covers (Interacting with Workflows):** Sending a Signal from one Workflow to another, how it
 appears in both histories (hands-on exercise: Signals from Workflows), a Signal to a Workflow that
 doesn't exist
-**Time:** about 20 minutes
+**Time:** about 10 minutes
 **Starts from:** `checkpoints/after-2-3/`; dev server, courier service, and Worker running;
 `account-harbor-bakery` running with two charges ($19.50).
 **Ends at:** `checkpoints/after-2-4/`.

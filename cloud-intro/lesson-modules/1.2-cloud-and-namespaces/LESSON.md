@@ -2,7 +2,7 @@
 
 **Covers (Introduction to Temporal Cloud):** The role of Temporal Cloud, logging in and a first
 look at the Cloud UI, what a Namespace is
-**Time:** about 30 minutes
+**Time:** about 15 minutes
 **Starts from:** `app/src/` as shipped (no code changes in this lesson); dev server, courier
 service, and local Worker running.
 **Ends with:** a `parcel-pigeon-staging` Namespace on the dev server; their Cloud Namespace ID,

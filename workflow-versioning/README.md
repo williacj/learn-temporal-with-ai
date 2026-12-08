@@ -57,9 +57,8 @@ tell you when.
 
 ## Lessons
 
-About 2 hours 40 minutes in total, in seven lessons of 15 to 30 minutes. That's longer than the
-official course's hour and a half, because most lessons wait on real Timers (a booking's
-one-minute follow-up) to show what a deploy does to bookings in flight.
+About 1 hour 20 minutes in total, in seven lessons of 10 to 15 minutes. Most lessons wait on real
+Timers (a booking's one-minute follow-up) to show what a deploy does to bookings in flight.
 
 | Say | Lesson | Versioning Workflows topics covered |
 |---|---|---|

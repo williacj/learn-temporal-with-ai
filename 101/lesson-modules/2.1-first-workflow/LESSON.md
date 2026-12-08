@@ -2,7 +2,7 @@
 
 **Covers (Temporal 101):** Writing a Workflow Definition, Input parameters and return values,
 Initializing the Worker
-**Time:** about 20 minutes
+**Time:** about 10 minutes
 **Starts from:** the starter files in `app/src/` (no checkpoint).
 **Ends at:** `checkpoints/after-2-1/`, with a Worker running.
 

@@ -65,7 +65,7 @@ lesson 2.1 one or two "Cloud terminals". The lessons tell you when.
 
 ## Lessons
 
-About three hours in total, in seven lessons of 20 to 30 minutes.
+About an hour and a half in total, in seven lessons of 10 to 15 minutes.
 
 | Say | Lesson | Introduction to Temporal Cloud topics covered |
 |---|---|---|

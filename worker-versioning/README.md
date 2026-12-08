@@ -63,9 +63,9 @@ ports (7233, 8233, 4545).
 
 ## Lessons
 
-About 1 hour 50 minutes in total, in six lessons, plus 10 minutes of catch-up if you're new to
-Temporal 102's topics. That's longer than a read-through would take, because you run every
-rollout, ramp and rollback yourself, with real one-minute waits in between.
+About an hour in total, in six lessons, plus 5 minutes of catch-up if you're new to Temporal
+102's topics. You run every rollout, ramp and rollback yourself, with real one-minute waits in
+between.
 
 | Say | Lesson | Worker Versioning topics covered |
 |---|---|---|

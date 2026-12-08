@@ -2,7 +2,7 @@
 
 **Covers (Temporal 101):** Executing a Workflow from the command line, Hands-on exercise 1,
 Executing a Workflow from application code
-**Time:** about 20 minutes
+**Time:** about 10 minutes
 **Starts from:** `checkpoints/after-2-1/`, Worker running.
 **Ends at:** `checkpoints/after-2-2/` (adds `client.ts`).
 

@@ -3,7 +3,7 @@
 **Covers (Crafting an Error Handling Strategy):** Idempotence and at-least-once Activities,
 idempotency keys from Activity info, how much to put in one Activity, resetting a Workflow
 Execution
-**Time:** about 25 minutes
+**Time:** about 15 minutes
 **Starts from:** `checkpoints/after-3-2/`; all four processes running; payment service in `normal`.
 **Ends at:** `checkpoints/after-3-3/`.
 

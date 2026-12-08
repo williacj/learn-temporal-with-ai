@@ -3,7 +3,7 @@
 **Covers (Versioning Workflows):** The patching API (`patched()`), what a patch records in the
 Event History (a marker and a search attribute), testing a patch against saved histories, a
 deploy with bookings in flight (the course's hands-on exercise)
-**Time:** about 30 minutes
+**Time:** about 15 minutes
 **Starts from:** `checkpoints/after-2-1/`, with `app/histories/delivery-order-1201.json`; dev
 server, courier service, and one Worker running.
 **Ends at:** `checkpoints/after-2-2/`, with `app/histories/delivery-order-2203.json` saved too.

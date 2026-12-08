@@ -4,7 +4,7 @@
 failures vs Workflow Execution failures, catching an Activity's failure and wrapping it, how
 Temporal represents failures (the failure classes), the client side (hands-on exercise 1, the
 rest)
-**Time:** about 25 minutes
+**Time:** about 15 minutes
 **Starts from:** `checkpoints/after-2-1/`; all four processes running; payment service in `normal`.
 **Ends at:** `checkpoints/after-2-2/`.
 

@@ -2,7 +2,7 @@
 
 **Covers (Securing Application Data):** Configuring CORS, integrating with the Web UI, ingress and
 authentication, using a Codec Server with Temporal Cloud
-**Time:** about 20 minutes
+**Time:** about 10 minutes
 **Starts from:** `checkpoints/after-3-1/`; dev server, courier service, Worker, and Codec Server
 running. **Ends at:** `checkpoints/after-3-2/`, with the Codec Server running *without* a token.
 

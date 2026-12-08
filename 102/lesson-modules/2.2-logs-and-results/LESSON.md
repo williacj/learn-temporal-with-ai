@@ -2,7 +2,7 @@
 
 **Covers (Temporal 102):** Logging in Workflows and Activities, customizing the logger, retrieving
 the result of a Workflow Execution started elsewhere
-**Time:** about 20 minutes
+**Time:** about 10 minutes
 **Starts from:** `checkpoints/after-2-1/`; dev server, courier service, and Worker running.
 **Ends at:** `checkpoints/after-2-2/`.
 

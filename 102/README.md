@@ -56,7 +56,7 @@ courier pricing service, and one or two Workers. The lessons tell you when.
 
 ## Lessons
 
-About five hours in total, in thirteen lessons of 15 to 30 minutes.
+About 2.5 hours in total, in thirteen lessons of 10 to 15 minutes.
 
 | Say | Lesson | Temporal 102 topics covered |
 |---|---|---|

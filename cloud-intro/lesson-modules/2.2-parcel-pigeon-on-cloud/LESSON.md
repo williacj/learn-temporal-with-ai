@@ -2,7 +2,7 @@
 
 **Covers (Introduction to Temporal Cloud):** The role of Temporal Cloud in practice, Workflows in
 the Cloud UI; beyond the class course: connecting the app's client and Worker with an API key
-**Time:** about 30 minutes
+**Time:** about 15 minutes
 **Starts from:** `app/src/` as shipped; dev server, courier service, and local Worker running; the
 Cloud terminal from 2.1 (or a new one with the three variables loaded again).
 **Ends at:** `checkpoints/after-2-2/` (the finished app). Two bookings completed on Cloud; the

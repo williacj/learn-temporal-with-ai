@@ -1,7 +1,7 @@
 # Lesson 1.1: Welcome and Setup
 
 **Covers (Temporal 102):** About this course, development environment, the starting app
-**Time:** about 15 minutes, plus about 10 for the catch-up if they skipped Temporal 101 here
+**Time:** about 10 minutes, plus about 5 for the catch-up if they skipped Temporal 101 here
 **Starts from:** a fresh clone (`app/src/` as shipped). **Ends with:** dev server, courier
 service, and Worker running; one booking completed; `PROGRESS.md` created.
 

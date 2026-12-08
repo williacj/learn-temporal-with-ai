@@ -3,7 +3,7 @@
 **Covers (Crafting an Error Handling Strategy):** Throwing errors from Activities,
 `ApplicationFailure`, non-retryable errors, how failures appear in the Event History (hands-on
 exercise 1, first part)
-**Time:** about 20 to 25 minutes
+**Time:** about 10 to 15 minutes
 **Starts from:** `app/src/` as shipped; all four processes running; payment service in `normal`.
 **Ends at:** `checkpoints/after-2-1/`.
 

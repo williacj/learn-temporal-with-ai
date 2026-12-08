@@ -2,7 +2,7 @@
 
 **Covers (Introduction to Temporal Cloud):** About this course, the exercise environment, what
 the Cloud lessons need
-**Time:** about 20 minutes, plus about 10 for the catch-up if they didn't take Temporal 102 here
+**Time:** about 10 minutes, plus about 5 for the catch-up if they didn't take Temporal 102 here
 **Starts from:** a fresh clone (`app/src/` as shipped: Temporal 102's finished app).
 **Ends with:** dev server, courier service, and local Worker running; one local booking completed;
 `PROGRESS.md` created with their Cloud access recorded.

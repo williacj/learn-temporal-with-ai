@@ -3,7 +3,7 @@
 **Covers (Worker Versioning):** Running two versions side by side, rolling out an incompatible
 change by switching the Current Version, PINNED and AUTO_UPGRADE Workflows during a rollout,
 versioning overrides, instant rollback, drainage, and retiring an old version
-**Time:** about 25 minutes
+**Time:** about 15 minutes
 **Starts from:** `checkpoints/after-2-1/`; dev server, courier service and Worker v1 running;
 Current Version `pigeon-booking:v1`. **Ends at:** `checkpoints/after-2-2/`; Worker v2 running and
 Current; v1 drained and its Worker stopped; every 22xx booking Completed.

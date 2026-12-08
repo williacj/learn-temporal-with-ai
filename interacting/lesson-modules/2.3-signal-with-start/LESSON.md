@@ -2,7 +2,7 @@
 
 **Covers (Interacting with Workflows):** Signal-With-Start, the entity Workflow pattern, a queue of
 Signals carried across Continue-As-New
-**Time:** about 30 minutes (the longest Signals lesson)
+**Time:** about 15 minutes (the longest Signals lesson)
 **Starts from:** `checkpoints/after-2-2/`; dev server, courier service, and Worker running.
 **Ends at:** `checkpoints/after-2-3/`.
 

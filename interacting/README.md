@@ -60,14 +60,14 @@ lessons tell you when.
 
 ## Lessons
 
-About 4.5 hours in total, in thirteen lessons of 10 to 30 minutes.
+About 2 hours 15 minutes in total, in thirteen lessons of 5 to 15 minutes.
 
 | Say | Lesson | Interacting with Workflows topics covered |
 |---|---|---|
 | start lesson 1.1 | Welcome and setup | Course setup, the starting app, a catch-up for newcomers |
 | start lesson 2.1 | Signals: a delivery you can mark done | What Signals are, developing and sending them (CLI and client), Signals in the Event History |
 | start lesson 2.2 | Changing a booking in flight | A second Signal, unhandled Signals, the default handler, handler order, common issues |
-| start lesson 2.3 | Business accounts (30 min) | Signal-With-Start, entity Workflows, Continue-As-New with a queue |
+| start lesson 2.3 | Business accounts (15 min) | Signal-With-Start, entity Workflows, Continue-As-New with a queue |
 | start lesson 2.4 | Bookings that report back | Signals from one Workflow to another, a missing receiver |
 | start lesson 3.1 | Queries: where is my parcel? | What Queries are, developing and sending them, static and dynamic definitions |
 | start lesson 4.1 | Finding bookings | Visibility, List Filters, custom Search Attributes set at start, listing from the SDK |
@@ -75,7 +75,7 @@ About 4.5 hours in total, in thirteen lessons of 10 to 30 minutes.
 | start lesson 5.1 | Canceling a booking | Canceling (CLI, SDK, Web UI), cleanup in a non-cancellable scope, batch cancel, cancel vs terminate |
 | start lesson 5.2 | Waiting for a courier: heartbeats | Heartbeats, details, throttling, Heartbeat Timeout, canceling an Activity |
 | start lesson 5.3 | Giving up on a courier | Cancellation Scopes, `withTimeout`, `consideredCancelled`, Activity cancellation types |
-| start lesson 6.1 | Let the courier answer (30 min) | Asynchronous Activity completion, task tokens, completing and failing from a client |
+| start lesson 6.1 | Let the courier answer (15 min) | Asynchronous Activity completion, task tokens, completing and failing from a client |
 | start lesson 6.2 | Wrap-up | Review, self-check, Updates in brief, next steps |
 
 ## How it's built

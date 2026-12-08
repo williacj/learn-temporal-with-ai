@@ -2,7 +2,7 @@
 
 **Covers (Temporal 102):** Introduction to testing Temporal applications, validating correctness
 of Activities, `MockActivityEnvironment`, testing expected failures
-**Time:** about 20 minutes
+**Time:** about 10 minutes
 **Starts from:** `checkpoints/after-2-3/`; dev server, courier service, and a Worker running.
 **Ends at:** `checkpoints/after-4-1/`.
 

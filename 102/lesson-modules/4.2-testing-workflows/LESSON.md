@@ -2,7 +2,7 @@
 
 **Covers (Temporal 102):** Testing Workflow Definitions, the time-skipping test environment,
 mocking Activities, testing compatibility with replay (hands-on exercise 2)
-**Time:** about 30 minutes
+**Time:** about 15 minutes
 **Starts from:** `checkpoints/after-4-1/`; dev server, courier service, and a Worker running.
 **Ends at:** `checkpoints/after-4-2/`, plus one saved history in `app/histories/`.
 

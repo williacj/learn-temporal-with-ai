@@ -2,7 +2,7 @@
 
 **Covers (Securing Application Data):** Custom payload converters, using a custom payload converter,
 composite data converters (hands-on exercise 1, converter part)
-**Time:** about 25 minutes
+**Time:** about 15 minutes
 **Starts from:** `app/src/` as shipped; dev server, courier service, and Worker running.
 **Ends at:** `checkpoints/after-2-1/`.
 

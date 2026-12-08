@@ -3,7 +3,7 @@
 **Covers (Temporal 101):** Introducing Temporal, What is a Workflow?, Workflow examples,
 Architectural overview, Options for running a Temporal Service, Integrating Temporal into other
 applications, Temporal SDKs, the Temporal CLI
-**Time:** about 15 minutes. No code.
+**Time:** about 10 minutes. No code.
 **Starts from:** lesson 1.1 done. **Ends with:** the learner can draw the architecture from memory.
 
 ## Learning goals

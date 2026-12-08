@@ -3,7 +3,7 @@
 **Covers (Interacting with Workflows):** Upserting Search Attributes from a Workflow, reading them
 back, clearing a value, what happens to custom attributes when the dev server restarts, removing
 one, the attribute types (and the sample on custom Search Attributes)
-**Time:** about 20 minutes
+**Time:** about 10 minutes
 **Starts from:** `checkpoints/after-4-1/`; dev server, courier service, and Worker running;
 `DeliveryZone` exists.
 **Ends at:** `checkpoints/after-4-2/`; the dev server started with the standing command below.

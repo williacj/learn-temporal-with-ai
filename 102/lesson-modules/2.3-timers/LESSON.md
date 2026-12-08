@@ -2,7 +2,7 @@
 
 **Covers (Temporal 102):** Timers in Workflows, running more than one Worker, what happens when a
 Worker stops mid-Workflow (hands-on exercise 1), canceling vs terminating
-**Time:** about 30 minutes
+**Time:** about 15 minutes
 **Starts from:** `checkpoints/after-2-2/`; dev server, courier service, and Worker running.
 **Ends at:** `checkpoints/after-2-3/`.
 

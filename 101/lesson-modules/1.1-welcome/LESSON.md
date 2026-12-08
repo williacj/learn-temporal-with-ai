@@ -1,7 +1,7 @@
 # Lesson 1.1: Welcome and Setup
 
 **Covers (Temporal 101):** About this course, environment setup
-**Time:** about 15 minutes
+**Time:** about 10 minutes
 **Starts from:** a fresh clone. **Ends with:** dev server running, dependencies installed, `PROGRESS.md` created.
 
 ## Learning goals

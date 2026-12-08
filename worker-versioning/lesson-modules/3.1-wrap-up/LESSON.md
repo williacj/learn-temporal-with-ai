@@ -3,7 +3,7 @@
 **Covers (Worker Versioning):** Choosing a versioning behavior per Workflow type, child Workflows
 and Continue-As-New under versioning, tooling around Worker Versioning, review and self-check,
 next steps
-**Time:** about 10 minutes
+**Time:** about 5 minutes
 **Starts from:** `checkpoints/after-2-3/`. Processes can be running or not; nothing here needs
 them. **Ends with:** the course complete in `PROGRESS.md`.
 

@@ -121,12 +121,12 @@ paste passwords or API keys into the chat.
 
   | Folder | Course | Time |
   |---|---|---|
-  | `interacting` | Interacting with Workflows: Signals, Queries, Search Attributes, cancellation | about 4.5 hours |
-  | `error-handling` | Crafting an Error Handling Strategy: failures, retries, timeouts, Sagas | about 4 hours |
-  | `workflow-versioning` | Versioning Workflows: patching and replay testing | about 2 hours 40 minutes |
-  | `worker-versioning` | Worker Versioning: Worker Deployments, Pinned and Auto-Upgrade | about 2 hours |
-  | `securing-data` | Securing Application Data: payload encryption and a Codec Server | about 3 hours 45 minutes |
-  | `cloud-intro` | Introduction to Temporal Cloud (needs your own Temporal Cloud account) | about 3 hours |
+  | `interacting` | Interacting with Workflows: Signals, Queries, Search Attributes, cancellation | about 2 hours 15 minutes |
+  | `error-handling` | Crafting an Error Handling Strategy: failures, retries, timeouts, Sagas | about 2 hours |
+  | `workflow-versioning` | Versioning Workflows: patching and replay testing | about 1 hour 20 minutes |
+  | `worker-versioning` | Worker Versioning: Worker Deployments, Pinned and Auto-Upgrade | about 1 hour |
+  | `securing-data` | Securing Application Data: payload encryption and a Codec Server | about 1 hour 50 minutes |
+  | `cloud-intro` | Introduction to Temporal Cloud (needs your own Temporal Cloud account) | about 1.5 hours |
 
   Each first lesson has a short catch-up if you learned 102's material elsewhere.
 

@@ -2,7 +2,7 @@
 
 **Covers (Securing Application Data):** When and how to use compression, working with large
 payloads
-**Time:** about 20 minutes
+**Time:** about 10 minutes
 **Starts from:** `checkpoints/after-2-2/`; dev server, courier service, and Worker running.
 **Ends at:** `checkpoints/after-2-3/`.
 

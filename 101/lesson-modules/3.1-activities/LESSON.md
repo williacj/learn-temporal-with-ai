@@ -2,7 +2,7 @@
 
 **Covers (Temporal 101):** What are Activities?, Registering Activities, Executing Activities,
 Using appropriate timeouts
-**Time:** about 25 minutes
+**Time:** about 15 minutes
 **Starts from:** `checkpoints/after-2-4/`, dev server and Worker running.
 **Ends at:** `checkpoints/after-3-1/`.
 

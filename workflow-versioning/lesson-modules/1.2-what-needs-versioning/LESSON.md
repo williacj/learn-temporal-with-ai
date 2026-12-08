@@ -3,7 +3,7 @@
 **Covers (Versioning Workflows):** What Workflow versioning is for, which changes need it,
 finding open executions of a Workflow Type, saving an Event History, what the determinism check
 compares (and what it doesn't), the approaches in one line each
-**Time:** about 20 minutes
+**Time:** about 10 minutes
 **Starts from:** `app/src/` as shipped; dev server, courier service, and one Worker running.
 **Ends at:** `checkpoints/after-1-2/`, with `app/histories/delivery-order-1201.json` saved.
 

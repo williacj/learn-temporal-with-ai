@@ -1,7 +1,7 @@
 # Lesson 6.2: Wrap-up
 
 **Covers (Interacting with Workflows):** Course review, self-check, next steps
-**Time:** about 10 minutes
+**Time:** about 5 minutes
 **Starts from:** `checkpoints/after-6-1/`. Processes can be running or not; nothing here needs them.
 **Ends with:** the course complete in `PROGRESS.md`.
 

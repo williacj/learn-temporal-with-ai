@@ -2,7 +2,7 @@
 
 **Covers (Securing Application Data):** Key management and rotation, key IDs in payload metadata,
 decrypting with old keys
-**Time:** about 25 minutes
+**Time:** about 15 minutes
 **Starts from:** `checkpoints/after-3-3/`; dev server, courier service, Worker, and Codec Server
 (no token) running; `app/histories/delivery-order-2202.json` saved (lesson 3.1).
 **Ends with:** no code changes; keys `key-1` and `key-2` both present, `key-2` current, nothing

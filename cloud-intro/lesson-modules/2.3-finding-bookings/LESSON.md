@@ -2,7 +2,7 @@
 
 **Covers (Introduction to Temporal Cloud):** The Workflows list and its filters, what a Search
 Attribute is, adding a custom one
-**Time:** about 25 minutes
+**Time:** about 15 minutes
 **Starts from:** `checkpoints/after-2-2/`; the Cloud terminal (three variables plus
 `WORKFLOW_ID_PREFIX`); no Cloud Worker running; dev server and local Worker running.
 **Ends with:** none of their `course-test-` bookings left Running on Cloud; a `ParcelZone` Search

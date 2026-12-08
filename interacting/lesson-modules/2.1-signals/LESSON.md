@@ -3,7 +3,7 @@
 **Covers (Interacting with Workflows):** What Signals are, defining and handling them, sending
 them from the CLI and from a client, Signals in the Event History, a hands-on exercise sending a
 Signal from client code
-**Time:** about 25 minutes
+**Time:** about 15 minutes
 **Starts from:** `app/src/` as shipped (102's finished app); dev server, courier service, and
 Worker running.
 **Ends at:** `checkpoints/after-2-1/`.

@@ -3,7 +3,7 @@
 **Covers (Interacting with Workflows):** A second Signal, what happens to a Signal with no
 handler, the default Signal handler, registering handlers before the first `await`, common issues
 with Signals
-**Time:** about 15 minutes
+**Time:** about 10 minutes
 **Starts from:** `checkpoints/after-2-1/`; dev server, courier service, and Worker running.
 **Ends at:** `checkpoints/after-2-2/`.
 

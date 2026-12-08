@@ -2,7 +2,7 @@
 
 **Covers (Securing Application Data):** About this course, development environment, the starting
 app
-**Time:** about 20 minutes, plus about 10 for the catch-up if they didn't take Temporal 102 here
+**Time:** about 10 minutes, plus about 5 for the catch-up if they didn't take Temporal 102 here
 **Starts from:** a fresh clone (`app/src/` as shipped). **Ends with:** dev server, courier
 service, and Worker running; booking 1101 completed; `PROGRESS.md` created.
 

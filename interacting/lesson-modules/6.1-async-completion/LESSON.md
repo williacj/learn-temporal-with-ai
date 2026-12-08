@@ -3,7 +3,7 @@
 **Covers (Interacting with Workflows):** What asynchronous Activity completion is and when to use
 it, how it compares with Signals, task tokens, `CompleteAsyncError`, completing and failing an
 Activity from outside the Worker (the course's last hands-on exercise)
-**Time:** about 30 minutes
+**Time:** about 15 minutes
 **Starts from:** `checkpoints/after-5-3/`; dev server (with both Search Attributes), courier
 service, Worker, and dispatch board running.
 **Ends at:** `checkpoints/after-6-1/`.

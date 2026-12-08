@@ -3,7 +3,7 @@
 **Covers (Temporal 102):** Debugging a Workflow that doesn't progress, terminating a Workflow
 Execution, finding and fixing an Activity bug while a Workflow runs, reading Event History while
 debugging (hands-on exercise 3)
-**Time:** about 30 minutes
+**Time:** about 15 minutes
 **Starts from:** `checkpoints/after-4-2/`; dev server, courier service, and a Worker running.
 **Ends at:** `checkpoints/after-4-3/`.
 

@@ -3,7 +3,7 @@
 **Covers (Worker Versioning):** Configuring a Worker with a deployment name, a Build ID and a
 default versioning behavior; a versioning behavior per Workflow; what happens with no Current
 Version; setting the Current Version; inspecting deployments, versions and Workflows
-**Time:** about 20 minutes
+**Time:** about 10 minutes
 **Starts from:** `app/src/` as shipped; dev server (`npm run server`), courier service, and the
 unversioned Worker running. **Ends at:** `checkpoints/after-2-1/`; Worker v1 running (the
 unversioned Worker stopped), Current Version `pigeon-booking:v1`, bookings 2101 and 2102

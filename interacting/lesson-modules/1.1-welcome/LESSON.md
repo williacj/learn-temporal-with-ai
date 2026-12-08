@@ -1,7 +1,7 @@
 # Lesson 1.1: Welcome and Setup
 
 **Covers (Interacting with Workflows):** About this course, the exercise environment, conventions
-**Time:** about 15 minutes, plus about 10 for the catch-up if they didn't take Temporal 102 here
+**Time:** about 10 minutes, plus about 5 for the catch-up if they didn't take Temporal 102 here
 **Starts from:** a fresh clone (`app/src/` as shipped: Temporal 102's finished app).
 **Ends with:** dev server, courier service, and Worker running; one booking completed;
 `PROGRESS.md` created.

@@ -2,7 +2,7 @@
 
 **Covers (Securing Application Data):** What data conversion is, the default data converter,
 working with sensitive data, payload converter vs payload codec
-**Time:** about 15 minutes
+**Time:** about 10 minutes
 **Starts from:** `app/src/` as shipped; dev server, courier service, and Worker running; booking
 1101 completed (lesson 1.1). **Ends with:** no code changes.
 

@@ -60,7 +60,7 @@ when.
 
 ## Lessons
 
-About four hours in total, in eleven lessons of 15 to 30 minutes.
+About two hours in total, in eleven lessons of 10 to 15 minutes.
 
 | Say | Lesson | Topics covered |
 |---|---|---|

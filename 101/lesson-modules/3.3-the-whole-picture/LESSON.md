@@ -1,7 +1,7 @@
 # Lesson 3.3: The Whole Picture
 
 **Covers (Temporal 101):** Chapter 9 example and code walkthrough, Hands-on exercise 4 (final)
-**Time:** about 25 minutes
+**Time:** about 15 minutes
 **Starts from:** `checkpoints/after-3-2/`; dev server, Worker, and courier service running.
 **Ends at:** `checkpoints/after-3-3/`, the finished app.
 

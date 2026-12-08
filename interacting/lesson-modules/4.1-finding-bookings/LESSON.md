@@ -3,7 +3,7 @@
 **Covers (Interacting with Workflows):** Visibility, List Filters, default and custom Search
 Attributes, creating a custom Search Attribute with the CLI, setting one when a Workflow starts,
 listing Workflows from the CLI and the SDK
-**Time:** about 20 minutes
+**Time:** about 10 minutes
 **Starts from:** `checkpoints/after-3-1/`; dev server, courier service, and Worker running.
 **Ends at:** `checkpoints/after-4-1/`.
 

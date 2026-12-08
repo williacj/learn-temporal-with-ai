@@ -2,7 +2,7 @@
 
 **Covers (Securing Application Data):** Course review, self-check, production considerations,
 next steps
-**Time:** about 15 minutes
+**Time:** about 10 minutes
 **Starts from:** `checkpoints/after-3-3/`. Processes can be running or not; nothing here needs them.
 **Ends with:** the course complete in `PROGRESS.md`.
 

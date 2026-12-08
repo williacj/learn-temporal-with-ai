@@ -4,7 +4,7 @@
 certificates as the alternative), how that differs from signing in to the UI; beyond the class
 course: pointing the `temporal` CLI at a Cloud Namespace with environment variables, flags, and a
 profile
-**Time:** about 30 minutes
+**Time:** about 15 minutes
 **Starts from:** `app/src/` as shipped (no code changes in this lesson). The local processes can
 be running or not.
 **Ends with:** a "Cloud terminal" whose `temporal` commands reach their Cloud Namespace; a `cloud`

@@ -2,7 +2,7 @@
 
 **Covers (Temporal 101):** How Temporal handles Activity failure, Activity Retry Policy example,
 Hands-on exercise 3
-**Time:** about 25 minutes. This is the lesson where Temporal clicks for most people.
+**Time:** about 15 minutes. This is the lesson where Temporal clicks for most people.
 **Starts from:** `checkpoints/after-3-1/`; dev server, Worker, and courier service running.
 **Ends at:** `checkpoints/after-3-2/`.
 

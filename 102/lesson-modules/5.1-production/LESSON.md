@@ -3,7 +3,7 @@
 **Covers (Temporal 102):** Overview of Temporal application deployment, the deployment landscape,
 building the application, bundling Workflows, configuring a Temporal Client for production, using
 the CLI with a remote Temporal Service
-**Time:** about 25 minutes
+**Time:** about 15 minutes
 **Starts from:** `checkpoints/after-4-3/`; dev server, courier service, and a Worker running.
 **Ends at:** `checkpoints/after-5-1/` (the finished app).
 

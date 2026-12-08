@@ -3,7 +3,7 @@
 **Covers (Crafting an Error Handling Strategy):** What timeouts are for; Activity timeouts
 (start-to-close, schedule-to-close, schedule-to-start); Workflow timeouts (execution, run, task)
 and why they're rarely wanted; limiting retries by time, not attempts
-**Time:** about 25 minutes
+**Time:** about 15 minutes
 **Starts from:** `checkpoints/after-3-1/`; all four processes running; payment service in `normal`.
 **Ends at:** `checkpoints/after-3-2/`.
 

@@ -2,7 +2,7 @@
 
 **Covers (Securing Application Data):** Working with sensitive data, an encryption codec, data
 encryption methods, integrating the data converter with the client and Worker
-**Time:** about 30 minutes
+**Time:** about 15 minutes
 **Starts from:** `checkpoints/after-2-1/`; dev server, courier service, and Worker running.
 **Ends at:** `checkpoints/after-2-2/`, plus the learner's own `app/.keys.env`.
 

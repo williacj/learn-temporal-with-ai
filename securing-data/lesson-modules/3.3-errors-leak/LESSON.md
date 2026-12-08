@@ -2,7 +2,7 @@
 
 **Covers (Securing Application Data):** Failure converters, encoding failure messages and stack
 traces (hands-on exercise 1, failure part)
-**Time:** about 20 minutes
+**Time:** about 10 minutes
 **Starts from:** `checkpoints/after-3-2/`; dev server, courier service, Worker, and Codec Server
 (no token) running. **Ends at:** `checkpoints/after-3-3/`, the finished app.
 

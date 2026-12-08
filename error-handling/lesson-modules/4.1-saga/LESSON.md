@@ -3,7 +3,7 @@
 **Covers (Crafting an Error Handling Strategy):** Handling a Workflow Execution that can't
 complete, rollback actions (compensations), the Saga pattern (hands-on exercise 3, the failure
 half)
-**Time:** about 25 minutes
+**Time:** about 15 minutes
 **Starts from:** `checkpoints/after-3-4/`; all four processes running; payment service in `normal`.
 **Ends at:** `checkpoints/after-4-1/`.
 

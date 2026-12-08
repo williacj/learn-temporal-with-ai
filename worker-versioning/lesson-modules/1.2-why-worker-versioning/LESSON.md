@@ -3,7 +3,7 @@
 **Covers (Worker Versioning):** The deployment problem for long-running Workflows, the ways teams
 cope without Worker Versioning, rolling, blue-green and rainbow deployments, Worker Deployments,
 Versions, Build IDs, the Current Version, and the PINNED and AUTO_UPGRADE behaviors
-**Time:** about 10 minutes
+**Time:** about 5 minutes
 **Starts from:** `app/src/` as shipped; dev server, courier service, and unversioned Worker
 running. **Ends at:** the same code (this lesson changes nothing).
 

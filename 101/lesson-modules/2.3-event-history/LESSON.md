@@ -2,7 +2,7 @@
 
 **Covers (Temporal 101):** Viewing Workflow history with the CLI, Viewing Workflow history from
 the Web UI, Hands-on exercise 2
-**Time:** about 15 minutes
+**Time:** about 10 minutes
 **Starts from:** `checkpoints/after-2-2/`, dev server and Worker running. **No code changes.**
 
 ## Learning goals

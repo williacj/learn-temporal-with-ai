@@ -3,7 +3,7 @@
 **Covers (Crafting an Error Handling Strategy):** Activity heartbeats: reporting progress and
 liveness, the heartbeat timeout, heartbeat details for resuming, throttling, seeing heartbeats
 from the CLI (hands-on exercise 2, the rest)
-**Time:** about 25 to 30 minutes
+**Time:** about 10 minutes
 **Starts from:** `checkpoints/after-3-3/`; all four processes running; payment service in `normal`.
 **Ends at:** `checkpoints/after-3-4/`.
 

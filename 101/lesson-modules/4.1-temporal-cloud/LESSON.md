@@ -2,7 +2,7 @@
 
 **Covers:** Beyond Temporal 101: connecting the finished app to Temporal Cloud (Namespace, endpoint,
 API key, TLS), keeping secrets out of code, and confirming where things ran.
-**Time:** about 25 minutes, plus however long Cloud sign-up takes.
+**Time:** about 15 minutes, plus however long Cloud sign-up takes.
 **Starts from:** `checkpoints/after-3-3/`; dev server, Worker, and courier service running.
 **Ends at:** `checkpoints/after-4-1/`. The app runs against the local dev server *or* Temporal
 Cloud, chosen by environment variables.

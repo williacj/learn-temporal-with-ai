@@ -2,7 +2,7 @@
 
 **Covers (Securing Application Data):** Sharing converter logic, remote data decoding, working with
 decoded payloads (hands-on exercise 2, server part)
-**Time:** about 20 minutes
+**Time:** about 10 minutes
 **Starts from:** `checkpoints/after-2-3/`; dev server, courier service, and Worker running;
 booking 2202 completed (lesson 2.2). **Ends at:** `checkpoints/after-3-1/`, plus
 `app/histories/delivery-order-2202.json`.

@@ -1,7 +1,7 @@
 # Lesson 4.3: Wrap-up
 
 **Covers (Crafting an Error Handling Strategy):** Course review, self-check, next steps
-**Time:** about 15 minutes
+**Time:** about 10 minutes
 **Starts from:** `checkpoints/after-4-2/`. Processes can be running or not; nothing here needs them.
 **Ends with:** the course complete in `PROGRESS.md`.
 

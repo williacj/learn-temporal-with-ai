@@ -2,7 +2,7 @@
 
 **Covers (Temporal 102):** Review of Workflows, Activities, and Workers; the Temporal Service's
 architecture; Workflow Execution states and how they close
-**Time:** about 20 minutes
+**Time:** about 10 minutes
 **Starts from:** `app/src/` as shipped; dev server, courier service, and Worker running.
 **Ends at:** the same code (the experiment in this lesson is undone).
 

@@ -2,7 +2,7 @@
 
 **Covers (Securing Application Data):** Working with sensitive data: what encryption can't cover,
 Search Attributes, naming
-**Time:** about 15 minutes
+**Time:** about 10 minutes
 **Starts from:** `checkpoints/after-3-3/`; dev server, courier service, Worker, and Codec Server
 (no token) running. **Ends with:** no code changes; one Search Attribute registered on the dev
 server.

@@ -3,7 +3,7 @@
 **Covers (Interacting with Workflows):** Canceling a Workflow Execution (CLI, SDK, Web UI),
 cancellation as an error inside the Workflow, cleanup in a non-cancellable scope, canceling many
 Workflows with a batch, canceling vs terminating
-**Time:** about 25 minutes
+**Time:** about 15 minutes
 **Starts from:** `checkpoints/after-4-2/`; dev server (with both Search Attributes), courier
 service, and Worker running.
 **Ends at:** `checkpoints/after-5-1/`.

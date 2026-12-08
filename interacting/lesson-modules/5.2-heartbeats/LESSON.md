@@ -2,7 +2,7 @@
 
 **Covers (Interacting with Workflows):** What an Activity heartbeat is, heartbeat details,
 throttling, the Heartbeat Timeout, canceling a running Activity from its Workflow
-**Time:** about 25 minutes
+**Time:** about 15 minutes
 **Starts from:** `checkpoints/after-5-1/`; dev server (with both Search Attributes), courier
 service, and Worker running.
 **Ends at:** `checkpoints/after-5-2/`; the dispatch board running too.

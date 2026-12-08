@@ -55,7 +55,7 @@ Worker, and the pricing service. The lessons tell you when to open each one.
 
 ## Lessons
 
-About three hours in total, in ten lessons of 10 to 25 minutes, plus an optional lesson on
+About an hour and a half in total, in ten lessons of 5 to 15 minutes, plus an optional lesson on
 Temporal Cloud (it needs a Cloud account).
 
 | Say | Lesson | Temporal 101 topics covered |

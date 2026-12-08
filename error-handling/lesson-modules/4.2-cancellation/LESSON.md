@@ -3,7 +3,7 @@
 **Covers (Crafting an Error Handling Strategy):** Canceling a Workflow Execution, cleanup in a
 canceled Workflow (`CancellationScope.nonCancellable`), how cancellation reaches a running Activity
 (heartbeats), terminating and when it's right (hands-on exercise 3, the cancel half)
-**Time:** about 25 to 30 minutes
+**Time:** about 10 minutes
 **Starts from:** `checkpoints/after-4-1/`; all four processes running; payment service in `normal`.
 **Ends at:** `checkpoints/after-4-2/` (the finished app).
 

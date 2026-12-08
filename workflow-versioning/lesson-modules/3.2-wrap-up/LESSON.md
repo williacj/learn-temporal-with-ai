@@ -3,7 +3,7 @@
 **Covers (Versioning Workflows):** Comparing the versioning approaches, best practices (patches in
 loops and branches, retiring patches promptly, checking which Workers still poll, a Task Queue per
 version), Worker Versioning in brief, self-check, next steps
-**Time:** about 15 minutes
+**Time:** about 10 minutes
 **Starts from:** `checkpoints/after-3-1/`. The dev server is needed for Step 2's one command;
 nothing else needs to run.
 **Ends with:** the course complete in `PROGRESS.md`.

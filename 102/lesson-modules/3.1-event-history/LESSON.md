@@ -2,7 +2,7 @@
 
 **Covers (Temporal 102):** How Workflow code maps to Commands, how Commands map to Events,
 Workflow Task states, sticky execution, Event History limits, interpreting Event History
-**Time:** about 25 minutes
+**Time:** about 15 minutes
 **Starts from:** `checkpoints/after-2-3/`; dev server, courier service, and at least one Worker running.
 **Ends at:** the same code (nothing changes in this lesson).
 

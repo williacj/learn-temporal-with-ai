@@ -2,7 +2,7 @@
 
 **Covers (Temporal 102):** Why Temporal requires determinism, how replay uses it, common sources
 of non-determinism, how the TypeScript SDK's sandbox helps, which changes are safe
-**Time:** about 25 minutes
+**Time:** about 15 minutes
 **Starts from:** `checkpoints/after-2-3/`; dev server, courier service, and a Worker running.
 **Ends at:** `checkpoints/after-2-3/` (every experiment is undone).
 

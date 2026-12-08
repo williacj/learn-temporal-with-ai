@@ -3,7 +3,7 @@
 **Covers (Versioning Workflows):** Versioning by giving the new version a different Workflow Type,
 checking for open executions of the old type before deleting it, what happens if you delete it
 too early, the costs of this approach
-**Time:** about 25 minutes
+**Time:** about 15 minutes
 **Starts from:** `checkpoints/after-1-2/`, with `app/histories/delivery-order-1201.json`; dev
 server, courier service, and one Worker running.
 **Ends at:** `checkpoints/after-2-1/` (the new `assignCourier` Activity and its test; the

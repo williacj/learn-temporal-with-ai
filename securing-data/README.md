@@ -65,7 +65,7 @@ tutor's rules forbid it from reading the file, and in Claude Code this folder's
 
 ## Lessons
 
-About 3 hours 45 minutes in total, in eleven lessons of 15 to 30 minutes (plus about 10 minutes
+About 1 hour 50 minutes in total, in eleven lessons of 10 to 15 minutes (plus about 5 minutes
 of catch-up if you didn't take Temporal 102 here).
 
 | Say | Lesson | Topics covered |

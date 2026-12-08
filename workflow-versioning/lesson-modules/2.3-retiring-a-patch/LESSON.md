@@ -3,7 +3,7 @@
 **Covers (Versioning Workflows):** The three-step patch lifecycle (patch, deprecate, remove),
 finding Workflows by version with the `TemporalChangeVersion` search attribute, `deprecatePatch()`,
 retiring saved histories, Queries on closed executions
-**Time:** about 30 minutes
+**Time:** about 15 minutes
 **Starts from:** `checkpoints/after-2-2/`, with `app/histories/delivery-order-1201.json` and
 `delivery-order-2203.json`; dev server, courier service, and one Worker running.
 **Ends at:** `checkpoints/after-2-3/` (no patch call; the courier is always assigned), with

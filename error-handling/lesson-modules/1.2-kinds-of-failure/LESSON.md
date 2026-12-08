@@ -3,7 +3,7 @@
 **Covers (Crafting an Error Handling Strategy):** Platform failures vs application failures; the
 three kinds of failure (transient, intermittent, permanent); forward and backward recovery;
 idempotence as an idea; what the course will use for each
-**Time:** about 20 minutes
+**Time:** about 10 minutes
 **Starts from:** `app/src/` as shipped; all four processes running.
 **Ends at:** the same code (no code changes); the payment service back in `normal` mode.
 

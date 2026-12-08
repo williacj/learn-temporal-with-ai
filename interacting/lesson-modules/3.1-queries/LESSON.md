@@ -3,7 +3,7 @@
 **Covers (Interacting with Workflows):** What Queries are, defining and handling them, sending
 them from the CLI and from a client, what a Query handler must not do, static and dynamic
 definitions, a hands-on exercise adding a Query
-**Time:** about 20 minutes
+**Time:** about 10 minutes
 **Starts from:** `checkpoints/after-2-4/`; dev server, courier service, and Worker running;
 `account-harbor-bakery` running.
 **Ends at:** `checkpoints/after-3-1/`.

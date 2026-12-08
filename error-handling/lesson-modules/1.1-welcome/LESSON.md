@@ -2,7 +2,7 @@
 
 **Covers (Crafting an Error Handling Strategy):** About this course, development environment, the
 starting app
-**Time:** about 15 minutes, plus about 10 for the catch-up if they didn't take Temporal 102 here
+**Time:** about 10 minutes, plus about 5 for the catch-up if they didn't take Temporal 102 here
 **Starts from:** a fresh clone (`app/src/` as shipped). **Ends with:** dev server, courier
 service, payment service, and Worker running; one booking completed; `PROGRESS.md` created.
 

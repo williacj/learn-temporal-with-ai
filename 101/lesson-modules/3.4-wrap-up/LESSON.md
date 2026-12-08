@@ -1,7 +1,7 @@
 # Lesson 3.4: Wrap-up
 
 **Covers (Temporal 101):** Conclusion
-**Time:** about 10 minutes
+**Time:** about 5 minutes
 **Starts from:** `checkpoints/after-3-3/`.
 
 ## Learning goals

@@ -3,7 +3,7 @@
 **Covers (Interacting with Workflows):** Cancellation Scopes as a tree, `withTimeout`, telling a
 timeout from a cancel with `consideredCancelled`, racing and canceling work, Activity
 cancellation types
-**Time:** about 20 minutes
+**Time:** about 10 minutes
 **Starts from:** `checkpoints/after-5-2/`; dev server (with both Search Attributes), courier
 service, Worker, and dispatch board running.
 **Ends at:** `checkpoints/after-5-3/`.

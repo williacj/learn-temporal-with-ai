@@ -3,7 +3,7 @@
 **Covers (Worker Versioning):** Testing a version before it gets traffic, a Ramping Version,
 spotting a bad version, rolling back a ramp, moving running Workflows to another version in an
 emergency, fixing forward, and AUTO_UPGRADE working on a compatible change
-**Time:** about 30 minutes
+**Time:** about 15 minutes
 **Starts from:** `checkpoints/after-2-2/`; dev server, courier service and Worker v2 running;
 Current Version `pigeon-booking:v2`. **Ends at:** `checkpoints/after-2-3/` (the finished app);
 build v4 running and Current; Workers v3 and v2 stopped after each was drained; every 23xx booking
